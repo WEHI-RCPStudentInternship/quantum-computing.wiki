@@ -8,4 +8,4 @@
 * [Quantum image processing: A review of advances in its security technologies](https://www.worldscientific.com/doi/10.1142/S0219749917300017), this review paper discuss the progress of quantum image processing techniques and their potential applications in filed of medical imaging
 
 ### Quantum Machine Learning
-* [Quantum Machine Learning](https://www.nature.com/articles/nature23474)by Jacob et al. This paper provides a thorough overview of the nascent field of quantum machine learning. 
+* [Quantum Machine Learning](https://www.nature.com/articles/nature23474) by Jacob et al (2017). This paper provides a thorough overview of the nascent field of quantum machine learning. 
