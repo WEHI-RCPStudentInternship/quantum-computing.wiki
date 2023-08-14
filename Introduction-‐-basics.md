@@ -1,6 +1,0 @@
-This is a list of videos and simple articles to slowly get you an understanding of Quantum Computing:
-* [Great video](https://www.youtube.com/watch?v=JhHMJCUmq28) explaining the basics of quantum computing, the video is 7mins long (this video is supported by [Australian academy of science](https://www.science.org.au/)) 
-* Learn About Quantum Bits or Qubits  - https://weeww.youtube.com/watch?v=ooDt9oaQZfE (from unauthorized Youtube channel)  
-* Human Genome [Alignment](https://www.youtube.com/watch?v=PMGstYcBgTY) (video) of thousands or hundreds of thousands of individual patient genomes to the one reference genome to keep information up to date, [such as TCGA](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.cancer.gov%2Fccg%2Fresearch%2Fgenome-sequencing%2Ftcga&data=05%7C01%7Cmosbergen.r%40wehi.edu.au%7Cbbd345bec98443aea45308db45facf3e%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638180715738685457%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=iLAy19cOqz77k9yiV%2BdGesQvqTowxjpcsXllZThsTP0%3D&reserved=0) 
-Another [video on human genome alignment](https://www.youtube.com/watch?v=o6EJwM8led4) 
-* [Map of quantum computing](https://www.youtube.com/watch?v=-UlxHPIEVqA)
