@@ -17,4 +17,4 @@ The goal of the presentation is actually a short summary of this full-wiki page,
 
 
 ## Road-Map Entry
-[Different states](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/States)
+[Different stages](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/States)
