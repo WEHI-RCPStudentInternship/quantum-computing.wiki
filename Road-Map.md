@@ -17,11 +17,11 @@ _For people with mathematical background and desired to read more related theore
 > After you have a brief understanding of a qubit, and truely accept the fact that in quantum world things just don't work in the way we might expect, we shall move to some of the more advance topics. In particular, **Quantum Gate & Circuits**, and **Quantum Measurement**.
 
 - [Logic Gates Rotate Qubits](https://www.youtube.com/watch?v=ZBaXPY_0TNI) 8 mins long. This video explains the strange effects of quantum logical gates, a further understanding on the nature of qubits. 
-- [2-Qubits Gate matrix representation ](https://www.youtube.com/watch?v=0ECbWBBbglw) 16 mins long. This video illustrate some mathematical foundations of matrix algebra in qubits, would be valuable to know if you intend to understand some of the papers in quantum computing field. 
+- [2-Qubits Gate matrix representation ](https://www.youtube.com/watch?v=0ECbWBBbglw) 16 mins long. This video illustrate some mathematical foundations of matrix algebra in qubits. 
 
 
 ### Can I skip Stage-one?
-- It's will be based on your intend, 
+- It will be based on your intention, if you want to read and understand academic papers in quantum computing, then stage-one is a must as it provides some fundamental matrix representations and calculations of qubits where researchers uses all the time. As well as some core concepts such as logic gates and circuits which is essential to know if you wanna fully understand stage-three. 
 
 ## Stage-Two: Intermediate Quantum Concepts
 
