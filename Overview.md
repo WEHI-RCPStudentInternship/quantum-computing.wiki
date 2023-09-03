@@ -15,4 +15,4 @@ The goal of the presentation is actually a short summary of this full-wiki page,
 
 
 ## Entry point - State zero
-
+[State zero](https://zh.wikipedia.org/wiki/布洛赫球面)
