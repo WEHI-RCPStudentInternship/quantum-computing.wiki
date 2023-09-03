@@ -11,6 +11,9 @@ _For people with mathematical background and desired to read more related theore
 ***
 
 ## State-One: Fundamentals of Quantum Computing
+> After you have a brief understanding of a qubit, and truely accept the fact that in quantum world things just don't work in the way we think it is, we shall move to some of the more advance topics. In particular, **Quantum Gate & Circuits**, and **Quantum Measurement**.
+
+[Logic Gates Rotate Qubits](https://www.youtube.com/watch?v=ZBaXPY_0TNI) 8 mins long. This video explains the strange effects of quantum logical gates, a further understanding on the nature of qubits. 
 
 ## State-Two: Intermediate Quantum Concepts
 
