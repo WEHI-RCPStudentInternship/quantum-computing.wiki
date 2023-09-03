@@ -1,8 +1,6 @@
 # Welcome to the Quantum-computing wiki!
 
 > This project aims to integrate valuable resources in quantum computing for researchers from WEHI, enabling them to quickly grasp the key concepts and ideas in the field of quantum computing and save valuable time. 
-![rFMm9mi8RB3hWbffaTpXSE](https://github.com/WEHI-ResearchComputing/quantum-computing/assets/79785037/80d89c1b-93d0-4903-84e2-a071dd4f62d0)
-
 ***
 
 
