@@ -6,7 +6,7 @@
 - [This video](https://www.youtube.com/watch?v=fkAAbXPEAtU) 10 mins long, explains the basics of superposition of qubits. 
 - [What is Qubits?](https://www.youtube.com/watch?v=90za6mazNps) 7 mins long, expand the difference between Qubit and classical bit by Bloch Sphere. 
 
-** For people with mathematical background and desired to read more related theoretical concepts, please go [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). We provides extra readings in related topic. 
+_For people with mathematical background and desired to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). _We provides extra readings in related topic._
 
 ***
 
