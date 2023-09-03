@@ -13,7 +13,7 @@
 
 
 ## About the presentation
-The goal of the presentation is actually a short summary of this full-wiki page, so if you don't have enough time
+The goal of the presentation is actually a short summary of this wiki page, where I would also provide some simple example on some of the core concepts, it's recommended if you don't have enough time to go though the wiki-page.
 
 
 ## Road-Map Entry
