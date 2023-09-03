@@ -14,5 +14,5 @@ Our goal is, for people with any background could benefits from this wiki-page b
 The goal of the presentation is actually a short summary of this full-wiki page, so if you don't have enough time
 
 
-## Entry point - State zero
-[State zero](https://zh.wikipedia.org/wiki/布洛赫球面)
+## Road-Map Entry
+[Different states](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/States)
