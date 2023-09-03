@@ -1,4 +1,4 @@
-## State-Zero: The Qubit
+## Stage-Zero: The Qubit
 
 > At **State - Zero**, we will providing some great resources for you to get start with, in particular, help you to understand what is a **Qubit**, which is the fundamental building blocks of quantum computing. No matter what's your desired destination in the field of quantum computing, this will be the starting point of entry. 
 
@@ -8,13 +8,21 @@
 
 _For people with mathematical background and desired to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). _We provides extra readings in related topic._
 
+### Can I skip state-zero?
+- Sadly no, no matter what's you intend in the field of quantum computing, a basic understanding of qubit is a must. 
+
 ***
 
-## State-One: Fundamentals of Quantum Computing
+## Stage-One: Fundamentals of Quantum Computing
 > After you have a brief understanding of a qubit, and truely accept the fact that in quantum world things just don't work in the way we think it is, we shall move to some of the more advance topics. In particular, **Quantum Gate & Circuits**, and **Quantum Measurement**.
 
-[Logic Gates Rotate Qubits](https://www.youtube.com/watch?v=ZBaXPY_0TNI) 8 mins long. This video explains the strange effects of quantum logical gates, a further understanding on the nature of qubits. 
+- [Logic Gates Rotate Qubits](https://www.youtube.com/watch?v=ZBaXPY_0TNI) 8 mins long. This video explains the strange effects of quantum logical gates, a further understanding on the nature of qubits. 
+- [2-Qubits Gate matrix representation ](https://www.youtube.com/watch?v=0ECbWBBbglw) 16 mins long. This video illustrate some mathematical foundations of matrix algebra in qubits, would be valuable to know if you intend to understand some of the papers in quantum computing field. 
 
-## State-Two: Intermediate Quantum Concepts
 
-## State-three: Practical applications and further directions
+### Can I skip Stage-one?
+- It's will be based on your intend, 
+
+## Stage-Two: Intermediate Quantum Concepts
+
+## Stage-three: Practical applications and further directions
