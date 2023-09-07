@@ -20,7 +20,7 @@ _For people with mathematical background and desired to read more related theore
 
 - [Logic Gates Rotate Qubits](https://www.youtube.com/watch?v=ZBaXPY_0TNI) 8 mins long. This video explains the strange effects of quantum logical gates, a further understanding on the nature of qubits. 
 - [2-Qubits Gate matrix representation ](https://www.youtube.com/watch?v=0ECbWBBbglw) 16 mins long. This video illustrate some mathematical foundations of matrix algebra in qubits. 
-[Measurements in quantum mechanics || Concepts](https://www.youtube.com/watch?v=u1R3kRWh1ek)10 mins long. This video explains the basic concept of quantum measurement. 
+- [Measurements in quantum mechanics || Concepts](https://www.youtube.com/watch?v=u1R3kRWh1ek)10 mins long. This video explains the basic concept of quantum measurement. 
 - [Measurements in quantum mechanics || Mathematical details](https://www.youtube.com/watch?v=odLwUXKY0Js) 13 mins long. This video is a sequel to the last video that illustrate the mathematics behind it. 
 
 
