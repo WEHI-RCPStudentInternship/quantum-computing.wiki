@@ -34,5 +34,5 @@ _For people with mathematical background and desired to read more related theore
 ### Can I skip Stage-two?
 - Again, it will be based on your intention, if you just wanna to run some simulations, then a basic idea of how those algorithms works would be enough, watch some of the videos listed above and grasp the key ideas. However if you want to dig in further, I would highly recommend to start by the public lecture delivered by Lucas Hackl, it would put you in a good position to go further. 
 
-## Stage-three: Practical applications and further directions
+## Final Stage: Practical applications and further directions
 > Now, if you briefly finished stages ahead, we can now starting to build things based on your knowledges, namely, quantum machine learning models. Of course there're many other potential applications and directions, I have list all related reading in files. Picking quantum machine learning as an entry point for real world application simply because it don't actually need you to have access to quantum computer, rather we run simulations and models on python packages. 
