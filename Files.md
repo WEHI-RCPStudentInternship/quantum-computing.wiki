@@ -12,6 +12,8 @@
 ### For Stage-one
 -  [QMT](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12550547/QMT_Chapter1.pdf)
 A full chapter in quantum measurement, delivers a solid foundation for this topic.
+- [Quantum circuits](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12550667/lecture11.pdf) Lecture slide from USC in topic of Quantum circuits. 
+
 
 ### For Stage -two
 
