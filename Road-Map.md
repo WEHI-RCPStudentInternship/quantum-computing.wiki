@@ -22,6 +22,7 @@ _For people with mathematical background and desired to read more related theore
 - [2-Qubits Gate matrix representation ](https://www.youtube.com/watch?v=0ECbWBBbglw) 16 mins long. This video illustrate some mathematical foundations of matrix algebra in qubits. 
 - [Measurements in quantum mechanics || Concepts](https://www.youtube.com/watch?v=u1R3kRWh1ek)10 mins long. This video explains the basic concept of quantum measurement. 
 - [Measurements in quantum mechanics || Mathematical details](https://www.youtube.com/watch?v=odLwUXKY0Js) 13 mins long. This video is a sequel to the last video that illustrate the mathematics behind it. 
+- [Quantum circuits](https://www.youtube.com/watch?v=_p7i2v21Ys8) 5 mins long. Explaining the concepts of quantum circuits with simple example. 
 
 
 ### Can I skip Stage-one?
