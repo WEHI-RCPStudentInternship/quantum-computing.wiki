@@ -26,5 +26,8 @@ _For people with mathematical background and desired to read more related theore
 - It will be based on your intention, if you want to read and understand academic papers in quantum computing, then stage-one is a must as it provides some fundamental matrix representations and calculations of qubits where researchers uses all the time. As well as some core concepts such as logic gates and circuits which is essential to know if you wanna fully understand stage-three. 
 
 ## Stage-Two: Intermediate Quantum Concepts
+> At this stage we could enter the heart of quantum computing, why it's fast? Why it's useful? What's the disadvantages? It's all lies in the topic of **Quantum Algorithms** and **Quantum Error correction**. 
+- [Grover's Algorithm ](https://www.youtube.com/watch?v=hK6BBluTGhU)9 mins long, illustrate the basic properties of such algorithm.
+
 
 ## Stage-three: Practical applications and further directions
