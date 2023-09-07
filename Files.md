@@ -10,7 +10,8 @@
 
 
 ### For Stage-one
-- [Quantum Measurement.com/WEHI-ResearchComputing/quantum-computing/files/12550525/QMT_Chapter1.pdf) A full chapter in quantum measurement, delivers a solid foundation for this topic.
+-  [QMT](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12550547/QMT_Chapter1.pdf)
+A full chapter in quantum measurement, delivers a solid foundation for this topic.
 
 ### For Stage -two
 
