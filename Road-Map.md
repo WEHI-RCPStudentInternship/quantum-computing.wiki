@@ -28,6 +28,9 @@ _For people with mathematical background and desired to read more related theore
 ## Stage-Two: Intermediate Quantum Concepts
 > At this stage we could enter the heart of quantum computing, why it's fast? Why it's useful? What's the disadvantages? It's all lies in the topic of **Quantum Algorithms** and **Quantum Error correction**. 
 - [Grover's Algorithm ](https://www.youtube.com/watch?v=hK6BBluTGhU)9 mins long, illustrate the basic properties of such algorithm.
+-[Lucas Hackl' Public lecture](https://www.mathphys.com.au/current-edition-2023) 1 Hour, taking you from basic quantum states to Grover's Algorithm, for those who want a relatively solid understanding. 
 
+### Can I skip Stage-two?
+- Again, it will be based on your intention, if you just wanna to run some simulations, then a basic idea of how those algorithms works would be enough, watch some of the videos listed above and grasp the key ideas. However if you want to dig in further, I would highly recommend to start by the public lecture delivered by Lucas Hackl, it would put you in a good position to go further. 
 
 ## Stage-three: Practical applications and further directions
