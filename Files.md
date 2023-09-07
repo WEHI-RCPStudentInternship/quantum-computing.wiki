@@ -10,8 +10,10 @@
 
 
 ### For Stage-one
+- [Quantum Measurement.com/WEHI-ResearchComputing/quantum-computing/files/12550525/QMT_Chapter1.pdf) A full chapter in quantum measurement, delivers a solid foundation for this topic.
+
 ### For Stage -two
 
-- [766eb82809dd269944b11e838ed1814b_MIT8_06S16_chap5.pdf](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12550209/766eb82809dd269944b11e838ed1814b_MIT8_06S16_chap5.pdf) 10 pages reading, introducing some of the main quantum algorithms. 
+- [Quantum algorithms](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12550209/766eb82809dd269944b11e838ed1814b_MIT8_06S16_chap5.pdf) 10 pages reading, introducing some of the main quantum algorithms. 
 
 ### For Stage -three
