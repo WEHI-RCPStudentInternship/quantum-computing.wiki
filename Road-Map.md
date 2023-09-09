@@ -10,7 +10,7 @@
 
 _For people with mathematical background and desired to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). _We provides extra readings in related topic._
 
-### Can I skip state-zero?
+### Can I skip stage-zero?
 - Sadly no, no matter what's you intend in the field of quantum computing, a basic understanding of qubit is a must. 
 
 ### Important Take Away From Stage-0
