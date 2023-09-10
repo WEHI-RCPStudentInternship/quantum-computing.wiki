@@ -24,6 +24,7 @@ A full chapter in quantum measurement, delivers a solid foundation for this topi
 
 ### For Stage -two
 
-- [Quantum algorithms](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12550209/766eb82809dd269944b11e838ed1814b_MIT8_06S16_chap5.pdf) 10 pages reading, introducing some of the main quantum algorithms. 
+- [Quantum algorithms](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12550209/766eb82809dd269944b11e838ed1814b_MIT8_06S16_chap5.pdf) 10 pages reading, introducing some main quantum algorithms. 
+- [QPE（quantum phase estimation)](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568097/Quantum_Computing_Lecture_10_2023.pdf) .QPE is designed to estimate the phase (or eigenvalue) of a unitary operator associated with a given eigenvector, a crucial algorithms in Quantum Computing. 
 
 ### For Stage -three
