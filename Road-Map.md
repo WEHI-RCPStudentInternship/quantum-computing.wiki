@@ -44,7 +44,8 @@ _For people with mathematical background and desired to read more related theore
 ## Final Stage: Practical applications and further directions
 > Now, if you briefly finished stages ahead, we can now starting to build things based on your knowledges, namely, quantum machine learning models. Of course there're many other potential applications and directions, I have list all related reading in files. Picking quantum machine learning as an entry point simply because it don't actually need you to have access to a quantum computer, rather we run simulations and models on python packages. 
 
-
+- [Pennylane Packages ](https://pennylane.ai)Commonly used QML packages.
+- [Tensorflow in QML](https://www.tensorflow.org/quantum)
 
 
 
