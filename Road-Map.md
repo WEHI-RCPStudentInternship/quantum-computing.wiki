@@ -6,7 +6,7 @@
 - [This video](https://www.youtube.com/watch?v=fkAAbXPEAtU) 10 mins long, explains the basics of superposition of qubits. 
 - [What is Qubits?](https://www.youtube.com/watch?v=90za6mazNps) 7 mins long, expand the difference between Qubit and classical bit by Bloch Sphere. 
 - [This website](https://www.quantum-inspire.com/kbase/superposition-and-entanglement/) provides a nice and short view of superposition and entanglement.
-
+- [Ted talk- Beginner guide in Quantum Computing](https://www.youtube.com/watch?v=QuR969uMICM)10 mins Ted-talk that take you through the basics of quantum computing. 
 
 _For people with mathematical background and desired to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). _We provides extra readings in related topic._
 
@@ -32,10 +32,19 @@ _For people with mathematical background and desired to read more related theore
 > At this stage we could enter the heart of quantum computing, why it's fast? Why it's useful? What's the disadvantages? It's all lies in the topic of **Quantum Algorithms** and **Quantum Error correction**. 
 
 - [Grover's Algorithm ](https://www.youtube.com/watch?v=hK6BBluTGhU)9 mins long, illustrate the basic properties of such algorithm.
-- [Lucas Hackl' Public lecture](https://www.mathphys.com.au/current-edition-2023) 1 Hour, taking you from basic quantum states to Grover's Algorithm, for those who want a relatively solid understanding. 
+- [Lucas Hackl' Public lecture](https://www.mathphys.com.au/current-edition-2023) 1 hour lecture that taking you from basic quantum states to Grover's Algorithm, for those who want a relatively solid understanding. 
+- [Quantum error correction ](https://www.youtube.com/watch?v=SyftDiU1G_4) One hour tutorial that take you through the key ideas of quantum error correction, including the concepts of Shor's 9 qubit Code. 
+- [Quantum Fourier transform](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568085/Quantum_Computing_Lecture_9.pdf)This lecture slide explains the how Fast Fourier transform applied in Quantum Computing. 
+
+
 
 ### Can I skip Stage-two?
 - Again, it will be based on your intention, if you just wanna to run some simulations, then a basic idea of how those algorithms works would be enough, watch some of the videos listed above and grasp the key ideas. However if you want to dig in further, I would highly recommend to start by the public lecture delivered by Lucas Hackl, it would put you in a good position to go further. 
 
 ## Final Stage: Practical applications and further directions
-> Now, if you briefly finished stages ahead, we can now starting to build things based on your knowledges, namely, quantum machine learning models. Of course there're many other potential applications and directions, I have list all related reading in files. Picking quantum machine learning as an entry point for real world application simply because it don't actually need you to have access to quantum computer, rather we run simulations and models on python packages. 
+> Now, if you briefly finished stages ahead, we can now starting to build things based on your knowledges, namely, quantum machine learning models. Of course there're many other potential applications and directions, I have list all related reading in files. Picking quantum machine learning as an entry point simply because it don't actually need you to have access to a quantum computer, rather we run simulations and models on python packages. 
+
+
+
+
+
