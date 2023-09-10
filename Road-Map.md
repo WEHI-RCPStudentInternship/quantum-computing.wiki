@@ -5,6 +5,7 @@
 - [How does quantum computing works?](https://www.youtube.com/watch?v=g_IaVepNDT4) 7 mins long video, illustrate the difference between a quantum computer and traditional computer. 
 - [This video](https://www.youtube.com/watch?v=fkAAbXPEAtU) 10 mins long, explains the basics of superposition of qubits. 
 - [What is Qubits?](https://www.youtube.com/watch?v=90za6mazNps) 7 mins long, expand the difference between Qubit and classical bit by Bloch Sphere. 
+-[Quantum computer explained with quantum physics ](https://www.youtube.com/watch?v=jHoEjvuPoB8&t=122s)9 mins long video clearly illustrate what is a quantum computer. 
 - [This website](https://www.quantum-inspire.com/kbase/superposition-and-entanglement/) provides a nice and short view of superposition and entanglement.
 - [Ted talk- Beginner guide in Quantum Computing](https://www.youtube.com/watch?v=QuR969uMICM)10 mins Ted-talk that take you through the basics of quantum computing. 
 
