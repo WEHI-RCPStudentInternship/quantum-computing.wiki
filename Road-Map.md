@@ -13,10 +13,6 @@ _For people with mathematical background and desired to read more related theore
 ### Can I skip stage-zero?
 - Sadly no, no matter what's you intend in the field of quantum computing, a basic understanding of qubit is a must. 
 
-### Important Take Away From Stage-0
-- Thinking qubit stage {1,0} as a continuous probability, rather than binary. 
-
-
 ***
 
 ## Stage-One: Fundamentals of Quantum Computing
