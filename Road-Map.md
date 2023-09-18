@@ -29,6 +29,8 @@ _For people with mathematical background and desired to read more related theore
 - [Measurements in quantum mechanics || Concepts](https://www.youtube.com/watch?v=u1R3kRWh1ek)10 mins long. This video explains the basic concept of quantum measurement. 
 - [Measurements in quantum mechanics || Mathematical details](https://www.youtube.com/watch?v=odLwUXKY0Js) 13 mins long. This video is a sequel to the last video that illustrate the mathematics behind it. 
 - [Quantum circuits](https://www.youtube.com/watch?v=_p7i2v21Ys8) 5 mins long. Explaining the concepts of quantum circuits with simple example. 
+- [Quantum computing for Business Managers](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12644185/3-What-Business-Managers-Should-Know-About-Quantum-Computing.pdf) This paper provide a non-technical explanation of quantum computing from a business manager perspective, by illustrating multiple real world applications and it's potentials. Good starting point. 
+
 
 
 ### Can I skip Stage-one?
