@@ -53,9 +53,10 @@ _For people with mathematical background and desired to read more related theore
 - Again, it will be based on your intention, if you just wanna to run some simulations, then a basic idea of how those algorithms works would be enough (also a must), watch some of the videos listed above and grasp the key ideas. However if you want to dig in further, I would highly recommend to start by the public lecture delivered by Lucas Hackl, it would put you in a good position to go further. 
 
 ## Final Stage: Practical applications and further directions
-> Now, if you briefly finished stages ahead, we can now starting to build things based on your knowledges, namely, quantum machine learning models. Of course there're many other potential applications and directions, I have list all related reading in files. Picking quantum machine learning as an entry point simply because it don't actually need you to have access to a quantum computer, rather we run simulations and models on python packages. 
+> Now, if you briefly finished stages ahead, we can now starting to build things based on your knowledges, namely, quantum machine learning models. Of course there're many other potential applications, I have list many related reading in the extra reading section. Picking quantum machine learning as an entry point simply because it don't actually need you to have access to a quantum computer, rather we run simulations and models based on python packages. 
 
 - [Pennylane Packages ](https://pennylane.ai) and [Tensorflow in QML](https://www.tensorflow.org/quantum) are most commonly used QML packages.
+- [Pennylane Free Tutorials](https://pennylane.ai/qml/) This is the best starting point for QML, a beginner-friendly tutorials that covers most of the important topics in QML, with python code as well. It also covering some of the basic concepts that we mentioned in stages ahead. 
 - [Kernel-based training of quantum models with Scikit](https://pennylane.ai/qml/demos/tutorial_kernel_based_training) This free tutorial provides a how kernel methods works on Quantum machine, which is a powerful technique used widely in data science. 
 - [Quantum Convolutional Neural Networks.](https://pennylane.ai/qml/glossary/qcnn.html) See how CNN, a famous image classification model applies on quantum machine. 
 
