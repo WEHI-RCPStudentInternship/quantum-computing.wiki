@@ -59,7 +59,8 @@ _For people with mathematical background and desired to read more related theore
 - [Pennylane Free Tutorials](https://pennylane.ai/qml/) This is the best starting point for QML, a beginner-friendly tutorials that covers most of the important topics in QML, with python code as well. It also covering some of the basic concepts that we mentioned in stages ahead. 
 - [Kernel-based training of quantum models with Scikit](https://pennylane.ai/qml/demos/tutorial_kernel_based_training) This free tutorial provides a how kernel methods works on Quantum machine, which is a powerful technique used widely in data science. 
 - [Quantum Convolutional Neural Networks.](https://pennylane.ai/qml/glossary/qcnn.html) See how CNN, a famous image classification model applies on quantum machine. 
-
+- [Quantum Machine Learning by Qiskit](https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) This is a full series of lectures in QML, taking you all the way from Qubits to QML, each lecture is approximately one hour long thus you can watch them selectively. 
+- [QML introduction](https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) This is also a whole series of videos that introduces QML, however each video is less than 10 mins, feel free to go though them. 
 
 
 
