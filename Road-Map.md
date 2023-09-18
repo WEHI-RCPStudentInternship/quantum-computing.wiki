@@ -31,6 +31,7 @@ _For people with mathematical background and desired to read more related theore
 - [Quantum circuits](https://www.youtube.com/watch?v=_p7i2v21Ys8) 5 mins long. Explaining the concepts of quantum circuits with simple example. 
 - [Quantum computing for Business Managers](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12644185/3-What-Business-Managers-Should-Know-About-Quantum-Computing.pdf) This paper provide a non-technical explanation of quantum computing from a business manager perspective, by illustrating multiple real world applications and it's potentials. Good starting point. 
 
+_For people with mathematical background and desired to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). _We provides extra readings in related topic._
 
 
 ### Can I skip Stage-one?
@@ -46,6 +47,7 @@ _For people with mathematical background and desired to read more related theore
 - [Quantum Fourier transform](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568085/Quantum_Computing_Lecture_9.pdf)This lecture slide explains the how Fast Fourier transform applied in Quantum Computing. 
 
 
+_For people with mathematical background and desired to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). _We provides extra readings in related topic._
 
 ### Can I skip Stage-two?
 - Again, it will be based on your intention, if you just wanna to run some simulations, then a basic idea of how those algorithms works would be enough (also a must), watch some of the videos listed above and grasp the key ideas. However if you want to dig in further, I would highly recommend to start by the public lecture delivered by Lucas Hackl, it would put you in a good position to go further. 
@@ -54,8 +56,9 @@ _For people with mathematical background and desired to read more related theore
 > Now, if you briefly finished stages ahead, we can now starting to build things based on your knowledges, namely, quantum machine learning models. Of course there're many other potential applications and directions, I have list all related reading in files. Picking quantum machine learning as an entry point simply because it don't actually need you to have access to a quantum computer, rather we run simulations and models on python packages. 
 
 - [Pennylane Packages ](https://pennylane.ai) and [Tensorflow in QML](https://www.tensorflow.org/quantum) are most commonly used QML packages.
-- [Training and evaluating quantum Kernels](https://pennylane.ai/qml/demos/ tutorial_kernels_module.html) This free tutorial provides a how kernel methods works on Quantum machine, which is a powerful technique used widely in data science. 
-- [And Kernel-based training of quantum models with Scikit](https://pennylane.ai/qml/demos/tutorial_kernel_based_training)
+- [Kernel-based training of quantum models with Scikit](https://pennylane.ai/qml/demos/tutorial_kernel_based_training) This free tutorial provides a how kernel methods works on Quantum machine, which is a powerful technique used widely in data science. 
+- [Quantum Convolutional Neural Networks.](https://pennylane.ai/qml/glossary/qcnn.html) See how CNN, a famous image classification model applies on quantum machine. 
+
 
 
 
