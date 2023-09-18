@@ -40,6 +40,7 @@ _For people with mathematical background and desired to read more related theore
 > At this stage we could enter the heart of quantum computing, why it's fast? Why it's useful? What's the disadvantages? It's all lies in the topic of **Quantum Algorithms** and **Quantum Error correction**. 
 
 - [Grover's Algorithm ](https://www.youtube.com/watch?v=hK6BBluTGhU)9 mins long, illustrate the basic properties of such algorithm.
+- [Grover's Algorithm with Python code](https://pennylane.ai/qml/demos/tutorial_grovers_algorithm) This is a really good online tutorial that introduce this important algorithm, good starting point. 
 - [Lucas Hackl' Public lecture](https://www.mathphys.com.au/current-edition-2023) 1 hour lecture that taking you from basic quantum states to Grover's Algorithm, for those who want a relatively solid understanding. 
 - [Quantum error correction ](https://www.youtube.com/watch?v=SyftDiU1G_4) One hour tutorial that take you through the key ideas of quantum error correction, including the concepts of Shor's 9 qubit Code. 
 - [Quantum Fourier transform](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568085/Quantum_Computing_Lecture_9.pdf)This lecture slide explains the how Fast Fourier transform applied in Quantum Computing. 
@@ -53,6 +54,8 @@ _For people with mathematical background and desired to read more related theore
 > Now, if you briefly finished stages ahead, we can now starting to build things based on your knowledges, namely, quantum machine learning models. Of course there're many other potential applications and directions, I have list all related reading in files. Picking quantum machine learning as an entry point simply because it don't actually need you to have access to a quantum computer, rather we run simulations and models on python packages. 
 
 - [Pennylane Packages ](https://pennylane.ai) and [Tensorflow in QML](https://www.tensorflow.org/quantum) are most commonly used QML packages.
+- [Training and evaluating quantum Kernels](https://pennylane.ai/qml/demos/ tutorial_kernels_module.html) This free tutorial provides a how kernel methods works on Quantum machine, which is a powerful technique used widely in data science. 
+- [And Kernel-based training of quantum models with Scikit](https://pennylane.ai/qml/demos/tutorial_kernel_based_training)
 
 
 
