@@ -1,5 +1,4 @@
-
-# Extra resources 
+ 
 > The extra readings provides mathematical explanation of all the important concepts appeared in the roadmap, assuming that the reader to at least have knowledges in:
 - Calculus 2 
 - Linear Algebra
