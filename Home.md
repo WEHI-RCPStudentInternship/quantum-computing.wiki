@@ -13,8 +13,7 @@
 
 
 ## About the presentation
-The goal of the presentation is actually a short summary of this wiki page, where I would also provide some simple example on some of the core concepts, it's recommended if you don't have enough time to go though the wiki-page.
-
+The goal of the presentation is actually a short summary of this wiki page, including how decisions are made during the construction of this wiki page. 
 
 ## Road-Map Entry
 > Please visit [Different stages](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Road-Map#stage-zero-the-qubit) where we have list all the valuable resources and clustered them into a roadmap that you could easily follow.
