@@ -1,6 +1,6 @@
 # Welcome to the quantum-computing wiki!
 
-> This project aims to integrate valuable resources in quantum computing for researchers from WEHI, enabling them to quickly grasp the key concepts and ideas in the field of quantum computing and save valuable time. 
+This project aims to integrate valuable resources in quantum computing for researchers from WEHI, enabling them to quickly grasp the key concepts and ideas in the field of quantum computing and save valuable time. 
 ***
 
 
@@ -16,4 +16,4 @@ Our goal is, for people with any background could benefits from this wiki-page b
 The goal of the presentation is actually a short summary of this wiki page, including how decisions are made during the construction of this wiki page. 
 
 ## Road-Map Entry
-> Please visit [Different stages](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Road-Map#stage-zero-the-qubit) where we have list all the valuable resources and clustered them into a roadmap that you could easily follow.
+Please visit [Different stages](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Road-Map#stage-zero-the-qubit) where we have list all the valuable resources and clustered them into a roadmap that you could easily follow.
