@@ -14,6 +14,8 @@
 
 - [Ted talk- Beginner guide in Quantum Computing](https://www.youtube.com/watch?v=QuR969uMICM)10 mins Ted-talk that take you through the basics of quantum computing. 
 
+- [Quantum Computing Expert Explains One Concept in 5 Levels of Difficulty](https://www.youtube.com/watch?v=OWJCfOvochA)19 mins long video, as the title stated, the expert explain a core concept in quantum computing from scratch into small details. 
+
 _For people with mathematical background and desired to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). _We provides extra readings in related topic._
 
 ### Can I skip stage-zero?
