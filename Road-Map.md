@@ -16,9 +16,9 @@
 
 - [Quantum Computing Expert Explains One Concept in 5 Levels of Difficulty](https://www.youtube.com/watch?v=OWJCfOvochA)19 mins long video, as the title stated, the expert explain a core concept in quantum computing from scratch into small details. 
 
-_For people who prefer a structured delivery of content from a single source, try this [2min introductory video] (https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg&ab_channel=QuantumML) and if you like it, feel free to follow along with [this channel] (https://www.youtube.com/playlist?list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) which contains a comprehensive collection of quantum computing topics up to quantum machine learning.
+_For people who prefer a structured delivery of content from a single source,_ try this [2min introductory video] (https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg&ab_channel=QuantumML) _and if you like it, feel free to follow along with_ [this channel] (https://www.youtube.com/playlist?list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) _which contains a comprehensive collection of quantum computing topics up to quantum machine learning._
 
-_Here is another [channel] (https://www.youtube.com/playlist?list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) from qubits to quantum machine learning that you can follow along with if you like a consistent learning structure. [Here] (https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI&ab_channel=Qiskit) is the first video in the channel, and if you enjoy it, feel free to continue with this channel.
+_Here is another [channel] (https://www.youtube.com/playlist?list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) from qubits to quantum machine learning that you can follow along with if you like a consistent learning structure. [Here] (https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI&ab_channel=Qiskit) is the first video in the channel, and if you enjoy it, feel free to continue with this channel._
 
 _For people with mathematical background and desired to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). _We provides extra readings in related topic._
 
