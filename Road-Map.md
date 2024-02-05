@@ -1,14 +1,14 @@
 ## Stage-Zero: The Qubit & Quantum Computing Basics 
 
-> At **State - Zero**, we will providing some great resources for you to get start with, in particular, help you to understand what is a **Qubit**, which is the fundamental building blocks of quantum computing. No matter what's your desired destination in the field of quantum computing, this will be the starting point of entry. 
+> At **State - Zero**, we will be providing some great resources for you to get start with, in particular, help you to understand what is a **Qubit**, which is the fundamental building blocks of quantum computing. No matter what's your desired destination in the field of quantum computing, this will be the starting point of entry. 
  
-- [How does quantum computing works?](https://www.youtube.com/watch?v=g_IaVepNDT4) 7 mins long video, illustrate the difference between a quantum computer and traditional computer. 
+- [How does quantum computing works?](https://www.youtube.com/watch?v=g_IaVepNDT4) 7 mins long video, illustrates the difference between a quantum computer and traditional computer. 
 
 - [This video](https://www.youtube.com/watch?v=fkAAbXPEAtU) 10 mins long, explains the basics of superposition of qubits. 
 
-- [What is Qubits?](https://www.youtube.com/watch?v=90za6mazNps) 7 mins long, expand the difference between Qubit and classical bit by Bloch Sphere. 
+- [What is Qubits?](https://www.youtube.com/watch?v=90za6mazNps) 7 mins long, explains the difference between Qubit and classical bit by Bloch Sphere. 
 
-- [Quantum computer explained with quantum physics ](https://www.youtube.com/watch?v=jHoEjvuPoB8&t=122s)9 mins long video clearly illustrate what is a quantum computer. 
+- [Quantum computer explained with quantum physics ](https://www.youtube.com/watch?v=jHoEjvuPoB8&t=122s)9 mins long video clearly illustrates what is a quantum computer. 
 
 - [This website](https://www.quantum-inspire.com/kbase/superposition-and-entanglement/) provides a nice and short view of superposition and entanglement.
 
