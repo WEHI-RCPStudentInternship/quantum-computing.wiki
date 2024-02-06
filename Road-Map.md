@@ -32,15 +32,16 @@ _For people with a mathematical background who want to explore more theoretical 
 ## Stage-One: Fundamentals of Quantum Computing
 > After you have a brief understanding of a qubit, and truely accept the fact that in quantum world things just don't work in the way we might expect, we shall move to some of the more advance topics. In particular, **Quantum Gate & Circuits**, and **Quantum Measurement**.
 
-- [Quantum Algorithm Introduction](https://www.quantum-inspire.com/kbase/what-is-a-quantum-algorithm). Brief explanation and video introducing foundations of quantum computing.
-- [Logic Gates Rotate Qubits](https://www.youtube.com/watch?v=ZBaXPY_0TNI) 8 mins long. This video explains the strange effects of quantum logical gates, a further understanding on the nature of qubits. 
-- [2-Qubits Gate matrix representation ](https://www.youtube.com/watch?v=0ECbWBBbglw) 16 mins long. This video illustrate some mathematical foundations of matrix algebra in qubits. 
-- [Measurements in quantum mechanics || Concepts](https://www.youtube.com/watch?v=u1R3kRWh1ek) 10 mins long. This video explains the basic concept of quantum measurement. 
-- [Measurements in quantum mechanics || Mathematical details](https://www.youtube.com/watch?v=odLwUXKY0Js) 13 mins long. This video is a sequel to the last video that illustrate the mathematics behind it. 
-- [Quantum circuits](https://www.youtube.com/watch?v=_p7i2v21Ys8) 5 mins long. Explaining the concepts of quantum circuits with simple example. 
-- [Quantum computing for Business Managers](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12644185/3-What-Business-Managers-Should-Know-About-Quantum-Computing.pdf) This paper provide a non-technical explanation of quantum computing from a business manager perspective, by illustrating multiple real world applications and it's potentials. Good starting point. 
+- [Quantum Algorithm Introduction](https://www.quantum-inspire.com/kbase/what-is-a-quantum-algorithm). Brief explanation and video introducing foundations of quantum computing. **Quantum Algorithm | Quantum Circuit**
+- [Logic Gates Rotate Qubits](https://www.youtube.com/watch?v=ZBaXPY_0TNI) 8 mins long. This video explains the strange effects of quantum logical gates, a further understanding on the nature of qubits. **Logic Gates | Measurement | Bloch Sphere Model | Visual Representation**
+- [How Quantum Entanglement Works](https://www.youtube.com/watch?v=nxIGNbcVKtA&ab_channel=Josh%27sChannel). 15mins long. This video uses visual and mathematical representations to display the behaviour of entangled qubits. **Entanglement | Qubit Amplitude | Complex Numbers | Linear Algebra | Matrix | Qubit Probability | Visual Representation | Logic Gates**
+- [2-Qubits Gate matrix representation ](https://www.youtube.com/watch?v=0ECbWBBbglw) 16 mins long. This video illustrate some mathematical foundations of matrix algebra in qubits. _If you liked this explanation and want to explore more mathematical notation, derivations, and explanations, check out the rest of the playlist_ [here](https://www.youtube.com/playlist?list=PLl0eQOWl7mnWPTQF7lgLWZmb5obvOowVw). **Logic Gates | Quantum Circuits | Linear Algebra**
+- [Measurements in quantum mechanics || Concepts](https://www.youtube.com/watch?v=u1R3kRWh1ek) 10 mins long. This video explains the basic concept of quantum measurement. **Measurement | Qubit Probability | Linear Algebra**
+- [Measurements in quantum mechanics || Mathematical details](https://www.youtube.com/watch?v=odLwUXKY0Js) 13 mins long. This video is a sequel to the last video that illustrate the mathematics behind it. **Measurement | Qubit Probability | Linear Algebra | Mathematical Derivation**
+- [Quantum circuits](https://www.youtube.com/watch?v=_p7i2v21Ys8) 5 mins long. Explaining the concepts of quantum circuits with simple example. **Quantum Circuits | Logic Gates | Linear Algebra | Matrix | Notation**
+- [Quantum computing for Business Managers](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12644185/3-What-Business-Managers-Should-Know-About-Quantum-Computing.pdf) This paper provide a non-technical explanation of quantum computing from a business manager perspective, by illustrating multiple real world applications and it's potentials. Good starting point. **Quantum Algorithms | Amplitude Amplification | Quantum Fourier Transform | Quantum Walks | Applications**
 
-_For people with mathematical background and desired to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). _We provides extra readings in related topic._
+_For people with a mathematical background and desire to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). _We have provided extra readings in related topics._
 
 
 ### Can I skip Stage-one?
