@@ -1,57 +1,99 @@
+ ## Definition List
+
+**Qubit**
+Subatomic particles that move rapidly between states.
+Example: electrons that change between spin states.
  
-> The extra readings provides mathematical explanations of all the important concepts appearing in the roadmap, assuming that the reader has  knowledges in:
+**Superposition**
+Analogy: When a coin is being flipped, it is in a state of superposition between its two faces; heads and tails. Similarly, qubits in their natural states exist a superposition of both their up and down (0 or 1) states. However, when the coin is stopped, or the qubit is measured, it can only exist in a definitive pure state.
+
+**Entanglement**
+When 2 or more qubits are in a closed state of superposition. Their final outcomes when measured, are mathematically related
+ 
+**Interference**
+What qubit amplitudes do when you add them up (constructive and destructive interference).
+ 
+**Wave function collapse**
+A wave function in superposition of a few states is reduced to a single state. Occurs in qubits from measurement.
+ 
+**Decoherence**
+ 
+**Error Correction**
+ 
+**Error Mitigation**
+Add different amounts of noise and extrapolate to what the answer would be if there was no noise
+ 
+**Ket 0 |0> and Ket 1 |1>**
+Notation encoding the state of a system. During superposition, a complex linear combination of these states is used.
+ 
+**Ket +**
+Qubit is in equal superposition of ket 0 and ket 1, thus has a 50% probability of being each state when measured.
+ 
+**Bell States**
+Specific quantum states of two qubits that represent the simplest (and maximal) examples of quantum entanglement
+ 
+**Algorithm**
+a step-by-step procedure to perform a calculation, or a sequence of instructions to solve a problem, where each step can be performed on a computer.
+ 
+**Quantum algorithm**
+An algorithm that involves entanglement and/or superposition.
+A sequence of quantum gates performed on one or more qubits that harness interference to change quantum states that boosts the probability of creating deterministic behaviour from entangled qubits.
+
+## Extra Readings
+
+> The following extra readings provides mathematical explanations of all the important concepts appearing in the roadmap, assuming that the reader has  knowledges in:
 - Calculus 2 
 - Linear Algebra
 - Physics 2
 
 
-## For Stage-Zero
+### For Stage-Zero
 
 - [The Bloch sphere and Hopf fibrations.pdf](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12505765/The.Bloch.sphere.and.Hopf.fibrations.pdf). 6-pages long reading, that illustrates the mathematical properties of the Bloch Sphere and Hopf with simple examples. 
 - [Entanglement and the Power of One Qubit](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568031/0505213.pdf). An important paper in the field of quantum, researchers looked into a special quantum circuit and its capability to perform a complex task efficiently, even when starting with a barely active quantum bit (qubit).
 
 
 
-## For Stage-One
+### For Stage-One
 -  [QMT](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12550547/QMT_Chapter1.pdf)
 A full chapter in quantum measurement, delivers a solid foundation for this topic.
 - [Quantum circuits](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12550667/lecture11.pdf) Lecture slide from USC in topic of Quantum circuits. 
 - [Feynman1986](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568028/Feynman1986_Article_QuantumMechanicalComputers.pdf) Quantum computers explained by Feynman, including logic states.
 
 
-## For Stage -Two
+### For Stage -Two
 
 - [Quantum algorithms](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12550209/766eb82809dd269944b11e838ed1814b_MIT8_06S16_chap5.pdf) 10 pages reading, introducing some main quantum algorithms. 
 - [QPE（quantum phase estimation)](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568097/Quantum_Computing_Lecture_10_2023.pdf). QPE is designed to estimate the phase (or eigenvalue) of a unitary operator associated with a given eigenvector, a crucial algorithm in Quantum Computing. 
 
-## For Stage -Three
+### For Stage -Three
 > At stage-three it's time to pick a specific direction based on your research interest! So, here's a list of well-clustered impactful papers covering some of the most popular research fields of quantum computing. However if you haven't decided on a specific topic yet, you can't go wrong with Cluster-E 'General reading of Quantum Computing and Physics'. 
 
-### Cluster-A Quantum Machine Learning Related
+#### Cluster-A Quantum Machine Learning Related
 > For cluster-A, since we already have Python packages like QNLP, you can run programming demonstrations on a suitable dataset. 
-#### Quantum Kernel Method and Quantum Neural Tangent Kernel 
+##### Quantum Kernel Method and Quantum Neural Tangent Kernel 
 - Liu, Junyu, Francesco Tacchino, Jennifer R. Glick, Liang Jiang, and Antonio Mezzacapo. 2022. “Representation Learning via Quantum Neural Tangent Kernels.” PRX Quantum 3 (3): 030323. https://doi.org/10.1103/PRXQuantum.3.030323. 
 - Schuld, Maria. 2021. “Supervised Quantum Machine Learning Models Are Kernel Methods.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2101.11020. 
 - Shirai, Norihito, Kenji Kubo, Kosuke Mitarai, and Keisuke Fujii. 2021. “Quantum Tangent Kernel.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2111.02951. 
 - Liu,Y.,Arunachalam,S.&Temme,K.A rigorous and robust quantum speed-up insupervised machine learning. Nat. Phys. 17, 1013–1017 (2021). https://doi.org/10.1038/s41567- 021-01287-z 
 
-#### Quantum Convolutional Neural Network 
+##### Quantum Convolutional Neural Network 
 - Cong, I., Choi, S. & Lukin, M.D. Quantum convolutional neural networks. Nat. Phys. 15, 1273–1278 (2019). https://doi.org/10.1038/s41567-019-0648-8 
 - Pesah, Arthur, M. Cerezo, Samson Wang, Tyler Volkoff, Andrew T. Sornborger, and Patrick J. Coles. n.d. “Absence of Barren Plateaus in Quantum Convolutional Neural Networks.” Physical Review X 11 (4): 041011. https://doi.org/10.1103/PhysRevX.11.041011 
 - Herrmann, J., Llima, S.M., Remm, A. et al. Realizing quantum convolutional neural networks on a superconducting quantum processor to recognize quantum phases. Nat Commun 13, 4144 (2022). https://doi.org/10.1038/s41467-022-31679-5 
 
-#### Generalisation and Overparameterization 
+##### Generalisation and Overparameterization 
 - Larocca, Martin, Nathan Ju, Diego Garc ́ıa-Mart ́ın, Patrick J. Coles, and M. Cerezo. 2021. “Theory of Overparametrization in Quantum Neural Networks.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2109.11676. 
 - Caro, Matthias C., Hsin-Yuan Huang, M. Cerezo, Kunal Sharma, Andrew Sornborger, Lukasz Cincio, and Patrick J. Coles. 2022. “Generalization in Quantum Machine Learning from Few Training Data.” Nature Communications 13 (1): 4919. https://www.nature.com/ articles/s41467-022-32550-3 
 
-#### Symmetry in quantum machine learning 
+##### Symmetry in quantum machine learning 
 - Larocca, Martin, Frederic Sauvage, Faris M. Sbahi, Guillaume Verdon, Patrick J. Coles, and M. Cerezo. 2022. “Group-Invariant Quantum Machine Learning.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2205.02261. 
 
-#### Hybrid classical-quantum neural networks 
+##### Hybrid classical-quantum neural networks 
 - Henderson, M., Shakya, S., Pradhan, S. et al. Quanvolutional neural networks: powering image recognition with quantum circuits. Quantum Mach. Intell. 2, 2 (2020). https://doi. org/10.1007/s42484-020-00012-y 
 - Mari, Andrea, Thomas R. Bromley, Josh Izaac, Maria Schuld, and Nathan Killoran. 2020. “Transfer Learning in Hybrid Classical-Quantum Neural Networks.” Quantum 4 (340): 340. https://quantum-journal.org/papers/q-2020-10-09-340/ 
 
-### Cluster-B Quantum Natural Language Processing
+#### Cluster-B Quantum Natural Language Processing
 > Like Cluster-A, with existing packages you could also run a programming demonstration with a suitable dataset. 
 
 - QuantumNaturalLanguageProcessing–Mediumhttps://medium.com/cambridge-quantum- computing/quantum-natural-language-processing-748d6f27b31d 
@@ -62,7 +104,7 @@ A full chapter in quantum measurement, delivers a solid foundation for this topi
 - Lorenz, Robin, Anna Pearson, Konstantinos Meichanetzidis, Dimitri Kartsaklis, and Bob Co- ecke. 2021. “QNLP in Practice: Running Compositional Models of Meaning on a Quantum Computer.” arXiv [cs.CL]. arXiv. http://arxiv.org/abs/2102.12846. 
 - Waseem,MuhammadHamza,JonathonLiu,VincentWang-Mas ́cianica,andBobCoecke.2022. “Language-Independence of DisCoCirc’s Text Circuits: English and Urdu.” In End-to-End Compositional Models of Vector-Based Semantics, edited by Michael Moortgat And Wijn- holds, 50–60. Electronic Proceedings in Theoretical Computer Science. Open Publishing As- sociation. https://cgi.cse.unsw.edu.au/ ̃eptcs/paper.cgi?E2ECOMPVEC.7 
 
-### Cluster-C Quantum Error Correction/Detection 
+#### Cluster-C Quantum Error Correction/Detection 
 - Fowler, Austin G., Matteo Mariantoni, John M. Martinis, and Andrew N. Cleland. 2012. “Sur- face Codes: Towards Practical Large-Scale Quantum Computation.” Physical Review. A 86 (3): 032324. https://doi.org/10.1103/PhysRevA.86.032324 
 - How Space and Time Could Be a Quantum Error-Correcting Code.QuantaMagazine.https: //www.quantamagazine.org/how-space-and-time-could-be-a-quantum-error- correcting-code-20190103/ 
 - Kibe, Tanay, Prabha Mandayam, and Ayan Mukhopadhyay. 2022. “Holographic Spacetime, Black Holes and Quantum Error Correcting Codes: A Review.” The European Physical Journal C 82 (5): 463. https://doi.org/10.1140/epjc/s10052-022-10382-1 
@@ -71,14 +113,14 @@ A full chapter in quantum measurement, delivers a solid foundation for this topi
 - Oscar Higgott. 2022. PyMatching: A Python Package for Decoding Quantum Codes with Minimum-Weight Perfect Matching. ACM Transactions on Quantum Computing 3, 3, Article 16 (September 2022), 16 pages. https://doi.org/10.1145/3505637 
 - FlamingPy, a cross-platform Python library with a variety of backends for efficient simu- lations of error correction in fault-tolerant quantum computers. https://github.com/XanaduAI/flamingpy 
 
-### Cluster-D Quantum Computational Complexity
+#### Cluster-D Quantum Computational Complexity
 - Bernstein, Ethan, and Umesh Vazirani. 1997. “Quantum Complexity Theory.” SIAM Journal on Computing 26 (5): 1411–73. https://doi.org/10.1137/S0097539796300921 
 - Watrous, John. 2008. “Quantum Computational Complexity.” arXiv [quant-Ph]. arXiv. http: //arxiv.org/abs/0804.3401. 
 - Chapman, Shira, and Giuseppe Policastro. 2022. “Quantum Computational Complexity from Quantum Information to Black Holes and Back.” The European Physical Journal C 82 (2): 128. https://doi.org/10.1140/epjc/s10052-022-10037-1 
 - Susskind, Leonard. Three Lectures on Complexity and Black Holes. Springer International Publishing. Accessed August 11, 2022. https://doi.org/10.1007/978-3-030-45109- 7 
 - Haferkamp, Jonas, Philippe Faist, Naga B. T. Kothakonda, Jens Eisert, and Nicole Yunger Halpern. 2022. “Linear Growth of Quantum Circuit Complexity.” Nature Physics 18 (5): 528–32. https://doi.org/10.1038/s41567-022-01539-6 
 
-### Cluster-E General readings in Quantum Computing and Physics
+#### Cluster-E General readings in Quantum Computing and Physics
 - Preskill, John. 2022. “The Physics of Quantum Information.” arXiv [quant-Ph]. arXiv. http: //arxiv.org/abs/2208.08064. 
 - Eisert, J., M. Cramer, and M. B. Plenio. 2010. “Colloquium: Area Laws for the Entangle- ment Entropy.” Reviews of Modern Physics 82 (1): 277–306. https://doi.org/10.1103/ RevModPhys.82.277 
 - Harlow, D. 2016. “Jerusalem Lectures on Black Holes and Quantum Information.” Reviews of Modern Physics 88 (1): 015002. https://doi.org/10.1103/RevModPhys.88.015002 
