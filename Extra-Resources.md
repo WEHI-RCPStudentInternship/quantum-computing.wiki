@@ -1,5 +1,5 @@
  
-> The extra readings provides mathematical explanation of all the important concepts appeared in the roadmap, assuming that the reader to at least have knowledges in:
+> The extra readings provides mathematical explanations of all the important concepts appearing in the roadmap, assuming that the reader has  knowledges in:
 - Calculus 2 
 - Linear Algebra
 - Physics 2
@@ -7,8 +7,8 @@
 
 ## For Stage-Zero
 
-- [The Bloch sphere and Hopf fibrations.pdf](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12505765/The.Bloch.sphere.and.Hopf.fibrations.pdf). 6-pages long reading, that illiterate the mathematical properties of Bloch Sphere and Hopf with simple examples. 
-- [Entanglement and the Power of One Qubit](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568031/0505213.pdf). An important paper in the field of quantum, researcher looked into a special quantum circuit and its capability to perform a complex task efficiently, even when starting with a barely active quantum bit (qubit).
+- [The Bloch sphere and Hopf fibrations.pdf](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12505765/The.Bloch.sphere.and.Hopf.fibrations.pdf). 6-pages long reading, that illustrates the mathematical properties of the Bloch Sphere and Hopf with simple examples. 
+- [Entanglement and the Power of One Qubit](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568031/0505213.pdf). An important paper in the field of quantum, researchers looked into a special quantum circuit and its capability to perform a complex task efficiently, even when starting with a barely active quantum bit (qubit).
 
 
 
@@ -16,19 +16,19 @@
 -  [QMT](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12550547/QMT_Chapter1.pdf)
 A full chapter in quantum measurement, delivers a solid foundation for this topic.
 - [Quantum circuits](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12550667/lecture11.pdf) Lecture slide from USC in topic of Quantum circuits. 
-- [Feynman1986](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568028/Feynman1986_Article_QuantumMechanicalComputers.pdf) Quantum computer explain by Feynman, including the concepts, logic state and more. 
+- [Feynman1986](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568028/Feynman1986_Article_QuantumMechanicalComputers.pdf) Quantum computers explained by Feynman, including logic states.
 
 
 ## For Stage -Two
 
 - [Quantum algorithms](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12550209/766eb82809dd269944b11e838ed1814b_MIT8_06S16_chap5.pdf) 10 pages reading, introducing some main quantum algorithms. 
-- [QPE（quantum phase estimation)](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568097/Quantum_Computing_Lecture_10_2023.pdf) .QPE is designed to estimate the phase (or eigenvalue) of a unitary operator associated with a given eigenvector, a crucial algorithms in Quantum Computing. 
+- [QPE（quantum phase estimation)](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568097/Quantum_Computing_Lecture_10_2023.pdf). QPE is designed to estimate the phase (or eigenvalue) of a unitary operator associated with a given eigenvector, a crucial algorithm in Quantum Computing. 
 
 ## For Stage -Three
-> At stage-three it's time to pick a specific direction based on your research interest! So, here's a list of well-clustered impactful papers covering some of the most popular research field of quantum computing. However if you haven't decided on a specific topic yet, you can't go wrong with Cluster-E 'General reading of Quantum Computing and Physics'. 
+> At stage-three it's time to pick a specific direction based on your research interest! So, here's a list of well-clustered impactful papers covering some of the most popular research fields of quantum computing. However if you haven't decided on a specific topic yet, you can't go wrong with Cluster-E 'General reading of Quantum Computing and Physics'. 
 
 ### Cluster-A Quantum Machine Learning Related
-> For cluster-A, since we already have Python packages like QNLP, you can run programming demonstration on a suitable dataset. 
+> For cluster-A, since we already have Python packages like QNLP, you can run programming demonstrations on a suitable dataset. 
 #### Quantum Kernel Method and Quantum Neural Tangent Kernel 
 - Liu, Junyu, Francesco Tacchino, Jennifer R. Glick, Liang Jiang, and Antonio Mezzacapo. 2022. “Representation Learning via Quantum Neural Tangent Kernels.” PRX Quantum 3 (3): 030323. https://doi.org/10.1103/PRXQuantum.3.030323. 
 - Schuld, Maria. 2021. “Supervised Quantum Machine Learning Models Are Kernel Methods.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2101.11020. 
