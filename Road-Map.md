@@ -3,6 +3,7 @@
 > At **State - Zero**, we will be providing some great resources for you to get start with, in particular, help you to understand what is a **Qubit**, which is the fundamental building blocks of quantum computing. No matter what's your desired destination in the field of quantum computing, this will be the starting point of entry. 
  
 - [How does quantum computing works?](https://www.youtube.com/watch?v=g_IaVepNDT4) 7 mins long video, illustrates the difference between a quantum computer and traditional computer. 
+Qubit | Superposition | Spin State
 
 - [This video](https://www.youtube.com/watch?v=fkAAbXPEAtU) 10 mins long, explains the basics of superposition of qubits. 
 
