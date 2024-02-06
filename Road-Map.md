@@ -6,7 +6,7 @@
 **Qubit | Superposition | Spin State**
 
 - [This video](https://www.youtube.com/watch?v=fkAAbXPEAtU) 10 mins long, explains the basics of superposition of qubits. 
-
+**Qubit | Entanglement**
 
 - [What is Qubits?](https://www.youtube.com/watch?v=90za6mazNps) 7 mins long, explains the difference between Qubit and classical bit by Bloch Sphere. 
 
