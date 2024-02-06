@@ -39,6 +39,20 @@ a step-by-step procedure to perform a calculation, or a sequence of instructions
 An algorithm that involves entanglement and/or superposition.
 A sequence of quantum gates performed on one or more qubits that harness interference to change quantum states that boosts the probability of creating deterministic behaviour from entangled qubits.
 
+## Application Ideas
+- AI (more power for forward and back propagation) - people with machine learning experience would be helpful
+- Neural models - down to molecular scale
+- Speed up the time it takes to train or evaluate a machine learning model.
+optimize and enhance existing computational algorithms for image classification, traffic management, or product design,
+- Bioinformatics has a lot of stochasticity (example alphafolds) which may be able to be tackled better with quantum computers than traditonal
+- Good at simulating natural world - quantum behaviour/stochastic behaviour. Might be able to overtake traditional computers best stochastic approximation; Bayesian theory.
+- Design and analysis of chemical compounds for medicine and agriculture - Quantum computing will help describe all of the quantum properties of all the atoms in the molecules (difficult computation for traditional computers
+- Quantum computers operate using the same properties that its trying to simulate
+- DNA sequence alignment - Quantum computing could create synthetic dna sequence with more genetic diversity - using caucasian dna as sample and use other versions to create stochastic process and triangulate how to jump between them -> build a non-european reference genome from WGS. Grab singapore whole genome sequencing and reverse engineer a reference sequencing
+- Enable a perfectly secure exchange of private messages,
+- ​​Encryption application - Hackers could not copy the encryption key secretly and perfectly due to quantum uncertainty
+- Quantum internet - Teleportation of information without physical transmission. Entangled across space or time where changing something about one particle can change another, creating a transmission channel
+
 ## Extra Readings
 
 > The following extra readings provides mathematical explanations of all the important concepts appearing in the roadmap, assuming that the reader has  knowledges in:
