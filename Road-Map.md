@@ -21,11 +21,11 @@
 
 ### Other Stage Zero options
 
-_For people who prefer a structured delivery of content from a single source,_ try this [2min introductory video](https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg&ab_channel=QuantumML) _and if you like it, feel free to follow along with_ [this channel](https://www.youtube.com/playlist?list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) _which contains a comprehensive collection of quantum computing topics up to quantum machine learning._
+For people who prefer a structured delivery of content from a single source, try this [2min introductory video](https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg&ab_channel=QuantumML) and if you like it, feel free to follow along with [this channel](https://www.youtube.com/playlist?list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) which contains a comprehensive collection of quantum computing topics up to quantum machine learning.
 
-_Another option for a structured delivery of content from a single source is_ [this channel](https://www.youtube.com/playlist?list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) _covering everything from qubits to quantum machine learning._ [Here](https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI&ab_channel=Qiskit) _is the first video in the channel which you can watch to see if you like the structure._
+Another option for a structured delivery of content from a single source is [this channel](https://www.youtube.com/playlist?list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) covering everything from qubits to quantum machine learning. [Here](https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI&ab_channel=Qiskit) is the first video in the channel which you can watch to see if you like the structure.
 
-_For people with a mathematical background who want to explore more theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files) _for further readings._
+For people with a mathematical background who want to explore more theoretical concepts, please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files) for further readings.
 
 ### Can I skip stage-zero?
 - Sadly no, no matter what's you intend in the field of quantum computing, a basic understanding of qubit is a must. 
