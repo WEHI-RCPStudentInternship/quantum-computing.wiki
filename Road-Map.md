@@ -44,7 +44,10 @@ For people with a mathematical background who want to explore more theoretical c
 - [Quantum circuits](https://www.youtube.com/watch?v=_p7i2v21Ys8) 5 mins long. Explaining the concepts of quantum circuits with simple example. **Quantum Circuits | Logic Gates | Linear Algebra | Matrix | Notation**
 - [Quantum computing for Business Managers](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12644185/3-What-Business-Managers-Should-Know-About-Quantum-Computing.pdf) This paper provide a non-technical explanation of quantum computing from a business manager perspective, by illustrating multiple real world applications and it's potentials. Good starting point. **Quantum Algorithms | Amplitude Amplification | Quantum Fourier Transform | Quantum Walks | Applications**
 
-_For people with a mathematical background and desire to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). _We have provided extra readings in related topics._
+
+### Other Stage One options
+
+For people with a mathematical background and desire to read more related theoretical concepts, please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). We have provided extra readings in related topics.
 
 
 ### Can I skip Stage-one?
