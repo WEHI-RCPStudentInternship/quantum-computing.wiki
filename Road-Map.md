@@ -78,7 +78,7 @@ _For people with a mathematical background who desire to read more related theor
 - [Quantum Machine Learning by Qiskit](https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) This is a full series of lectures in QML, taking you all the way from Qubits to QML. Each lecture is approximately one hour long thus you can watch them selectively. 
 - [QML introduction](https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) This is also a whole series of short videos that introduces QML. 
 
-_Additional tools can be accessed in the extra resources section_ [here]().
+_Additional tools can be accessed in the extra resources section_ [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Extra-Resources#software-tools).
 
 
 
