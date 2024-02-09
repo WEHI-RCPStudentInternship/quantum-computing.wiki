@@ -23,6 +23,7 @@
 
 - For people who prefer a structured delivery of content from a single source, try this [2min introductory video](https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg&ab_channel=QuantumML) and if you like it, feel free to follow along with [this channel](https://www.youtube.com/playlist?list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) which contains a comprehensive collection of quantum computing topics up to quantum machine learning.
 - Another option for a structured delivery of content from a single source is [this channel](https://www.youtube.com/playlist?list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) covering everything from qubits to quantum machine learning. [Here](https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI&ab_channel=Qiskit) is the first video in the channel which you can watch to see if you like the structure.
+- Another option for a structured delivery of content is via Linkedin's [Quantum Computing Courses](https://www.linkedin.com/learning/search?keywords=quantum%20computing). Sign up for a free trial of premium to get access.
 - For people with a mathematical background who want to explore more theoretical concepts, please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files) for further readings.
 
 ### Can I skip stage-zero?
@@ -58,6 +59,7 @@
 - [Grover's Algorithm with Python code](https://pennylane.ai/qml/demos/tutorial_grovers_algorithm) This is a really good online tutorial that introduces this important algorithm. **Grover's Algorithm | Python | Unstructured Search | Oracle Function | Diffuse Operator | Quantum Circuit | Notation | Visual Representation |  Qubit Amplitude | Qubit Probability**
 - [Lucas Hackl' Public lecture](https://www.mathphys.com.au/current-edition-2023) 1 hour lecture that takes you from basic quantum states to Grover's Algorithm, for those who want a relatively solid understanding. **Grover's Algorithm | Unstructured Search | Oracle Function | Diffuse Operator | Quantum Circuit | Notation | Visual Representation | Linear Algebra | Qubit Amplitude | Qubit Probability**
 - [Quantum error correction ](https://www.youtube.com/watch?v=SyftDiU1G_4) 1 hour tutorial that will take you through the key ideas of quantum error correction, including the concepts of Shor's 9 qubit Code. **Error Correction | Quantum Circuit | Entanglement | Shor's Algorithm | Notation | Mathematical Derivation**
+- [Current NISQ Technology and Beyond](https://www.cornell.edu/video/john-preskill-quantum-computing-nisq-era-beyond) 1+ hour video on capabilities and limitations of current quantum devices.
 - [Quantum Fourier transform](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568085/Quantum_Computing_Lecture_9.pdf) These lecture slides explains how the Fast Fourier transform is applied in Quantum Computing. **Quantum Fourier Transform | Quantum Circuit | Notation | Mathematical Derivation | Inverse Quantum Fourier Transform | Quantum Phase Estimation | Oracle Function | Linear Algebra**
 
 
@@ -73,8 +75,11 @@ _For people with a mathematical background who desire to read more related theor
 - [Pennylane Free Tutorials](https://pennylane.ai/qml/) This is the best starting point for QML, a beginner-friendly tutorials that covers most of the important topics in QML, with python code as well. It also covering some of the basic concepts that we mentioned in stages ahead. 
 - [Kernel-based training of quantum models with Scikit](https://pennylane.ai/qml/demos/tutorial_kernel_based_training) This free tutorial provides a how kernel methods works on Quantum machine, which is a powerful technique used widely in data science. 
 - [Quantum Convolutional Neural Networks.](https://pennylane.ai/qml/glossary/qcnn.html) See how CNN, a famous image classification model applies on quantum machine. 
-- [Quantum Machine Learning by Qiskit](https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) This is a full series of lectures in QML, taking you all the way from Qubits to QML, each lecture is approximately one hour long thus you can watch them selectively. 
-- [QML introduction](https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) This is also a whole series of videos that introduces QML, however each video is less than 10 mins, feel free to go though them. 
+- [Quantum Machine Learning by Qiskit](https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) This is a full series of lectures in QML, taking you all the way from Qubits to QML. Each lecture is approximately one hour long thus you can watch them selectively. 
+- [QML introduction](https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) This is also a whole series of short videos that introduces QML. 
+
+_Additional tools can be accessed in the extra resources section_ [here]().
+
 
 
 
