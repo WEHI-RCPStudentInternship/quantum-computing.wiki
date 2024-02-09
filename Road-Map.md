@@ -52,16 +52,16 @@
 - It will be based on your intention, if you want to read and understand academic papers in quantum computing, then stage-one is a must as it provides some fundamental matrix representations and calculations of qubits where researchers uses all the time. As well as some core concepts such as logic gates and circuits which is essential to know if you wanna fully understand stage-two. 
 
 ## Stage-Two: Intermediate Quantum Concepts
-> At this stage we could enter the heart of quantum computing, why it's fast? Why it's useful? What's the disadvantages? It's all lies in the topic of **Quantum Algorithms** and **Quantum Error correction**. 
+> At this stage we could enter the heart of quantum computing, why it's fast? Why it's useful? What's the disadvantages? It all lies in the topic of **Quantum Algorithms** and **Quantum Error correction**. 
 
-- [Grover's Algorithm ](https://www.youtube.com/watch?v=hK6BBluTGhU)9 mins long, illustrate the basic properties of such algorithm.
-- [Grover's Algorithm with Python code](https://pennylane.ai/qml/demos/tutorial_grovers_algorithm) This is a really good online tutorial that introduce this important algorithm, good starting point. 
-- [Lucas Hackl' Public lecture](https://www.mathphys.com.au/current-edition-2023) 1 hour lecture that taking you from basic quantum states to Grover's Algorithm, for those who want a relatively solid understanding. 
-- [Quantum error correction ](https://www.youtube.com/watch?v=SyftDiU1G_4) One hour tutorial that take you through the key ideas of quantum error correction, including the concepts of Shor's 9 qubit Code. 
-- [Quantum Fourier transform](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568085/Quantum_Computing_Lecture_9.pdf)This lecture slide explains the how Fast Fourier transform applied in Quantum Computing. 
+- [Grover's Algorithm ](https://www.youtube.com/watch?v=hK6BBluTGhU) 9 mins long, illustrating the basic properties of Grover's algorithm. **Grover's Algorithm | Superposition | Unstructured Search | Oracle Function | Quantum Circuit | Notation | Qubit Amplitude | Qubit Probability**
+- [Grover's Algorithm with Python code] (https://pennylane.ai/qml/demos/tutorial_grovers_algorithm) This is a really good online tutorial that introduces this important algorithm. **Grover's Algorithm | Python | Unstructured Search | Oracle Function | Diffuse Operator | Quantum Circuit | Notation | Visual Representation |  Qubit Amplitude | Qubit Probability**
+- [Lucas Hackl' Public lecture](https://www.mathphys.com.au/current-edition-2023) 1 hour lecture that takes you from basic quantum states to Grover's Algorithm, for those who want a relatively solid understanding. **Grover's Algorithm | Unstructured Search | Oracle Function | Diffuse Operator | Quantum Circuit | Notation | Visual Representation | Linear Algebra | Qubit Amplitude | Qubit Probability**
+- [Quantum error correction ](https://www.youtube.com/watch?v=SyftDiU1G_4) 1 hour tutorial that will take you through the key ideas of quantum error correction, including the concepts of Shor's 9 qubit Code. **Error Correction | Quantum Circuit | Entanglement | Shor's Algorithm | Notation | Mathematical Derivation**
+- [Quantum Fourier transform](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568085/Quantum_Computing_Lecture_9.pdf) These lecture slides explains how the Fast Fourier transform is applied in Quantum Computing. **Quantum Fourier Transform | Quantum Circuit | Notation | Mathematical Derivation | Inverse Quantum Fourier Transform | Quantum Phase Estimation | Oracle Function | Linear Algebra**
 
 
-_For people with mathematical background and desired to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). _We provides extra readings in related topic._
+_For people with a mathematical background who desire to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files) _for extra readings._
 
 ### Can I skip Stage-two?
 - Again, it will be based on your intention, if you just wanna to run some simulations, then a basic idea of how those algorithms works would be enough (also a must), watch some of the videos listed above and grasp the key ideas. However if you want to dig in further, I would highly recommend to start by the public lecture delivered by Lucas Hackl, it would put you in a good position to go further. 
