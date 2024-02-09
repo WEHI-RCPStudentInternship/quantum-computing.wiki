@@ -53,6 +53,11 @@ optimize and enhance existing computational algorithms for image classification,
 - ​​Encryption application - Hackers could not copy the encryption key secretly and perfectly due to quantum uncertainty
 - Quantum internet - Teleportation of information without physical transmission. Entangled across space or time where changing something about one particle can change another, creating a transmission channel
 
+## Software tools
+- Use [Snapshot](https://docs.pennylane.ai/en/stable/code/api/pennylane.[Snapshot](https://docs.pennylane.ai/en/stable/code/api/pennylane.Snapshot.html#pennylane.Snapshot).html#pennylane.Snapshot) to inspect quantum circuits and see how they change in each step.
+- [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org/) contains a list of algorithms that can inspire you.
+- [IBM Quantum Computer](https://quantum-computing.ibm.com/?fbclid=IwAR0qb-Ag2v4OGCOTl_NlsPmsTYOPhP5z9tdQGM2wVcY3h8toa05FBD6ofMY) gives you remote access to quantum computing technology.
+
 ## Extra Readings
 
 > The following extra readings provides mathematical explanations of all the important concepts appearing in the roadmap, assuming that the reader has  knowledges in:
