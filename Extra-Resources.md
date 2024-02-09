@@ -58,6 +58,17 @@ optimize and enhance existing computational algorithms for image classification,
 - [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org/) contains a list of algorithms that can inspire you.
 - [IBM Quantum Computer](https://quantum-computing.ibm.com/?fbclid=IwAR0qb-Ag2v4OGCOTl_NlsPmsTYOPhP5z9tdQGM2wVcY3h8toa05FBD6ofMY) gives you remote access to quantum computing technology.
 
+## Technical diary
+[How to install python](https://www.youtube.com/watch?v=M323OL6K5vs)
+[How to install PennyLane | PennyLane Tutorial](https://youtube.com/watch?v=RDdYapLntbE)
+When "jupyter command can not be found", click [here](https://stackoverflow.com/questions/35313876/after-installing-with-pip-jupyter-command-not-found) because the issue may be you have python3 and not python installed.
+
+## List of questions/future topics for exploration
+- How do you entangle qubits?
+- Can you detangle qubits, or interfere with the quantum state of one of the entangled qubits to see if that affects the entanglement?
+- Is there downside in creating a highly entangled (lots of qubit) system?
+- Why does measuring qubit state collapse the system?
+
 ## Extra Readings
 
 > The following extra readings provides mathematical explanations of all the important concepts appearing in the roadmap, assuming that the reader has  knowledges in:
