@@ -26,7 +26,7 @@
 - For people with a mathematical background who want to explore more theoretical concepts, please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files) for further readings.
 
 ### Can I skip stage-zero?
-- Sadly no, no matter what's you intend in the field of quantum computing, a basic understanding of qubit is a must. 
+- Sadly no, no matter what you intend in the field of quantum computing, a basic understanding of qubits is a must. 
 
 ***
 
@@ -49,7 +49,7 @@
 
 
 ### Can I skip Stage-one?
-- It will be based on your intention, if you want to read and understand academic papers in quantum computing, then stage-one is a must as it provides some fundamental matrix representations and calculations of qubits where researchers uses all the time. As well as some core concepts such as logic gates and circuits which is essential to know if you wanna fully understand stage-two. 
+- It will be based on your intention, if you want to read and understand academic papers in quantum computing, then stage-one is a must as it provides some fundamental matrix representations and calculations of qubits which researchers use all the time. It also consists of some core concepts such as logic gates and circuits which is essential to fully understand stage-two. 
 
 ## Stage-Two: Intermediate Quantum Concepts
 > At this stage we could enter the heart of quantum computing, why it's fast? Why it's useful? What's the disadvantages? It all lies in the topic of **Quantum Algorithms** and **Quantum Error correction**. 
@@ -64,10 +64,10 @@
 _For people with a mathematical background who desire to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files) _for extra readings._
 
 ### Can I skip Stage-two?
-- Again, it will be based on your intention, if you just wanna to run some simulations, then a basic idea of how those algorithms works would be enough (also a must), watch some of the videos listed above and grasp the key ideas. However if you want to dig in further, I would highly recommend to start by the public lecture delivered by Lucas Hackl, it would put you in a good position to go further. 
+- Again, it will be based on your intention. If you just want to run some basic simulations, then a general idea of how those algorithms works would be enough. However if you want to dig deeper, I would highly recommend watching all of the videos in stage-two, especially the public lecture delivered by Lucas Hackl.
 
 ## Final Stage: Practical applications and further directions
-> Now, if you briefly finished stages ahead, we can now starting to build things based on your knowledges, namely, quantum machine learning models. Of course there're many other potential applications, I have list many related reading in the extra reading section. Picking quantum machine learning as an entry point simply because it don't actually need you to have access to a quantum computer, rather we run simulations and models based on python packages. 
+> Now, if you have finished the previous stages, you can start progressing to concepts such as quantum machine learning models. Of course there are many other potential applications, which have been listed in the extra reading section. Quantum machine learning is a suggested entry point simply because it doesn't actually need you to have access to a quantum computer, rather it allows for simulations and models based on python packages. 
 
 - [Pennylane Packages ](https://pennylane.ai) and [Tensorflow in QML](https://www.tensorflow.org/quantum) are most commonly used QML packages, you should defiantly read though those instructions. 
 - [Pennylane Free Tutorials](https://pennylane.ai/qml/) This is the best starting point for QML, a beginner-friendly tutorials that covers most of the important topics in QML, with python code as well. It also covering some of the basic concepts that we mentioned in stages ahead. 
