@@ -16,10 +16,6 @@ What qubit amplitudes do when you add them up (constructive and destructive inte
 **Wave function collapse**
 A wave function in superposition of a few states is reduced to a single state. Occurs in qubits from measurement.
  
-**Decoherence**
- 
-**Error Correction**
- 
 **Error Mitigation**
 Add different amounts of noise and extrapolate to what the answer would be if there was no noise
  
