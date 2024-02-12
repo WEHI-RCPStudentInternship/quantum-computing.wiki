@@ -158,10 +158,10 @@ A full chapter in quantum measurement, delivers a solid foundation for this topi
 #### Cluster F Applications of Quantum computing in biology
 
 
-| Research Area | Prerequisites    | Relevant research    |
---- | --- | --- | --- |--- |--- |--- |--- |--- |--- |--- |---
-| Protein Folding  | :---: | :---: |
-| Sequence Alignment | 301   | 283   |
-| Protein-DNA binding data|  |  |
+ Research Area | Prerequisites    | Relevant research    
+--- | --- | --- 
+ Protein Folding  | :---: | :---: 
+ Sequence Alignment | 301   | 283   
+ Protein-DNA binding data|  |  
  
 
