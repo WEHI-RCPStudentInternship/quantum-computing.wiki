@@ -133,7 +133,7 @@ Generalisation and Overparameterization
 Research Area | Prerequisites    | Relevant research[R]/tutorials[T]    
 --- | --- | --- 
 Quantum NLP | | [“Quantum Natural Language Processing on Near-Term Quantum Computers.”](http://arxiv.org/abs/2005.04147)   K. Meichanetzidis et al 2021[R]
-. | | [Quantum Natural Language Processing](https://medium.com/cambridge-quantum- computing/quantum-natural-language-processing-748d6f27b31d) Medium [T] 
+. | | [Quantum Natural Language Processing](https://medium.com/cambridge-quantum-computing/quantum-natural-language-processing-748d6f27b31d) Medium [T] 
 . | | - Coecke, Bob, Giovanni De Felice, Konstantinos Meichanetzidis, and Alexis Toumi. 2020. “Foundations for Near-Term Quantum Natural Language Processing.” https://arxiv. org/abs/2012.03755 
 . | | - Felice Konstantinos Meichanetzidis Stephen Clark Bob Coecke, Dimitri Kartsaklis Ian Fan Richie Yeung Anna Pearson Robin Lorenz Alexis Toumi Giovanni de. n.d. Lambeq: A High- Level Python Library for Quantum Natural Language Processing. Github. Accessed June 29, 2022. https://github.com/CQCL/lambeq. 
 . | | - Coecke,Bob,GiovannideFelice,KonstantinosMeichanetzidis,andAlexisToumi.2021.“How to Make Qubits Speak.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2107.06776. 
