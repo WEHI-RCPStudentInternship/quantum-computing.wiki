@@ -95,18 +95,23 @@ A full chapter in quantum measurement, delivers a solid foundation for this topi
 ### For Stage -Three
 > At stage-three it's time to pick a specific direction based on your research interest! So, here's a list of well-clustered impactful papers covering some of the most popular research fields of quantum computing. However if you haven't decided on a specific topic yet, you can't go wrong with Cluster-E 'General reading of Quantum Computing and Physics'. 
 
-#### Cluster-A Quantum Machine Learning Related
+#### Cluster-A Quantum Machine Learning
 > For cluster-A, since we already have Python packages like QNLP, you can run programming demonstrations on a suitable dataset. 
-##### Quantum Kernel Method and Quantum Neural Tangent Kernel 
-- Liu, Junyu, Francesco Tacchino, Jennifer R. Glick, Liang Jiang, and Antonio Mezzacapo. 2022. “Representation Learning via Quantum Neural Tangent Kernels.” PRX Quantum 3 (3): 030323. https://doi.org/10.1103/PRXQuantum.3.030323. 
-- Schuld, Maria. 2021. “Supervised Quantum Machine Learning Models Are Kernel Methods.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2101.11020. 
-- Shirai, Norihito, Kenji Kubo, Kosuke Mitarai, and Keisuke Fujii. 2021. “Quantum Tangent Kernel.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2111.02951. 
-- Liu,Y.,Arunachalam,S.&Temme,K.A rigorous and robust quantum speed-up insupervised machine learning. Nat. Phys. 17, 1013–1017 (2021). https://doi.org/10.1038/s41567- 021-01287-z 
 
-##### Quantum Convolutional Neural Network 
-- Cong, I., Choi, S. & Lukin, M.D. Quantum convolutional neural networks. Nat. Phys. 15, 1273–1278 (2019). https://doi.org/10.1038/s41567-019-0648-8 
-- Pesah, Arthur, M. Cerezo, Samson Wang, Tyler Volkoff, Andrew T. Sornborger, and Patrick J. Coles. n.d. “Absence of Barren Plateaus in Quantum Convolutional Neural Networks.” Physical Review X 11 (4): 041011. https://doi.org/10.1103/PhysRevX.11.041011 
-- Herrmann, J., Llima, S.M., Remm, A. et al. Realizing quantum convolutional neural networks on a superconducting quantum processor to recognize quantum phases. Nat Commun 13, 4144 (2022). https://doi.org/10.1038/s41467-022-31679-5 
+Research Area | Prerequisites    | Relevant research    
+--- | --- | --- 
+ Quantum Kernel Method | :---: | - Liu, Junyu, Francesco Tacchino, Jennifer R. Glick, Liang Jiang, and Antonio Mezzacapo. 2022. “Representation Learning via Quantum Neural Tangent Kernels.” PRX Quantum 3 (3): 030323. https://doi.org/10.1103/PRXQuantum.3.030323. 
+| | - Schuld, Maria. 2021. “Supervised Quantum Machine Learning Models Are Kernel Methods.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2101.11020. 
+| | - Shirai, Norihito, Kenji Kubo, Kosuke Mitarai, and Keisuke Fujii. 2021. “Quantum Tangent Kernel.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2111.02951. 
+| | - Liu,Y.,Arunachalam,S.&Temme,K.A rigorous and robust quantum speed-up insupervised machine learning. Nat. Phys. 17, 1013–1017 (2021). https://doi.org/10.1038/s41567- 021-01287-z 
+
+ Quantum CNN | 301   | - Cong, I., Choi, S. & Lukin, M.D. Quantum convolutional neural networks. Nat. Phys. 15, 1273–1278 (2019). https://doi.org/10.1038/s41567-019-0648-8 
+| | - Pesah, Arthur, M. Cerezo, Samson Wang, Tyler Volkoff, Andrew T. Sornborger, and Patrick J. Coles. n.d. “Absence of Barren Plateaus in Quantum Convolutional Neural Networks.” Physical Review X 11 (4): 041011. https://doi.org/10.1103/PhysRevX.11.041011 
+| |- Herrmann, J., Llima, S.M., Remm, A. et al. Realizing quantum convolutional neural networks on a superconducting quantum processor to recognize quantum phases. Nat Commun 13, 4144 (2022). https://doi.org/10.1038/s41467-022-31679-5 
+
+ Protein-DNA binding data|  |  
+
+
 
 ##### Generalisation and Overparameterization 
 - Larocca, Martin, Nathan Ju, Diego Garc ́ıa-Mart ́ın, Patrick J. Coles, and M. Cerezo. 2021. “Theory of Overparametrization in Quantum Neural Networks.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2109.11676. 
@@ -147,6 +152,8 @@ A full chapter in quantum measurement, delivers a solid foundation for this topi
 - Haferkamp, Jonas, Philippe Faist, Naga B. T. Kothakonda, Jens Eisert, and Nicole Yunger Halpern. 2022. “Linear Growth of Quantum Circuit Complexity.” Nature Physics 18 (5): 528–32. https://doi.org/10.1038/s41567-022-01539-6 
 
 #### Cluster-E General readings in Quantum Computing and Physics
+
+
 - Preskill, John. 2022. “The Physics of Quantum Information.” arXiv [quant-Ph]. arXiv. http: //arxiv.org/abs/2208.08064. 
 - Eisert, J., M. Cramer, and M. B. Plenio. 2010. “Colloquium: Area Laws for the Entangle- ment Entropy.” Reviews of Modern Physics 82 (1): 277–306. https://doi.org/10.1103/ RevModPhys.82.277 
 - Harlow, D. 2016. “Jerusalem Lectures on Black Holes and Quantum Information.” Reviews of Modern Physics 88 (1): 015002. https://doi.org/10.1103/RevModPhys.88.015002 
