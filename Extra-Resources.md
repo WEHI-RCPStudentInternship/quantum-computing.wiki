@@ -155,4 +155,13 @@ A full chapter in quantum measurement, delivers a solid foundation for this topi
 - Swingle, Brian. 2018. “Spacetime from Entanglement.” Annual Review of Condensed Mat- ter Physics 9 (1): 345–58. https://www.annualreviews.org/doi/10.1146/annurev- conmatphys-033117-054219 
 - Halpern, Nicole Yunger. 2018. “Quantum Steampunk: Quantum Information, Thermody- namics, Their Intersection, and Applications Thereof across Physics.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/1807.09786. 
 
+#### Cluster F Applications of Quantum computing in biology
+
+
+| Research Area | Prerequisites    | Relevant research    |
+--- | --- | --- | --- |--- |--- |--- |--- |--- |--- |--- |---
+| Protein Folding  | :---: | :---: |
+| Sequence Alignment | 301   | 283   |
+| Protein-DNA binding data|  |  |
+ 
 
