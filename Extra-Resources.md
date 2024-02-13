@@ -108,7 +108,7 @@ Quantum NLP | Introductory Tutorial [T] | [An introduction to Quantum Natural La
 . | Foundational paper [R] |  [“Foundations for Near-Term Quantum Natural Language Processing.”](https://arxiv.org/abs/2012.03755) Coecke et al.
 . | Popular Code Repo [C][T] |  ["Lambeq: A High- Level Python Library for Quantum Natural Language Processing"](https://github.com/CQCL/lambeq) Coeke et al
 . | Sentiment Analysis, hierarchical clustering [R]| [“How to Make Qubits Speak.”](http://arxiv.org/abs/2107.06776) Coecke et al
-.| | - Lorenz, Robin, Anna Pearson, Konstantinos Meichanetzidis, Dimitri Kartsaklis, and Bob Co- ecke. 2021. “QNLP in Practice: Running Compositional Models of Meaning on a Quantum Computer.” arXiv [cs.CL]. arXiv. http://arxiv.org/abs/2102.12846. 
+.| Text classification, meaning classification, relative pronoun [R]  | [“QNLP in Practice: Running Compositional Models of Meaning on a Quantum Computer.”](http://arxiv.org/abs/2102.12846) Lorenz et al. 
 Quantum neural networks | | - Henderson, M., Shakya, S., Pradhan, S. et al. Quanvolutional neural networks: powering image recognition with quantum circuits. Quantum Mach. Intell. 2, 2 (2020). https://doi. org/10.1007/s42484-020-00012-y 
 .| | - Mari, Andrea, Thomas R. Bromley, Josh Izaac, Maria Schuld, and Nathan Killoran. 2020. “Transfer Learning in Hybrid Classical-Quantum Neural Networks.” Quantum 4 (340): 340. https://quantum-journal.org/papers/q-2020-10-09-340/ 
  Quantum Kernel Method | :---: | - Liu, Junyu, Francesco Tacchino, Jennifer R. Glick, Liang Jiang, and Antonio Mezzacapo. 2022. “Representation Learning via Quantum Neural Tangent Kernels.” PRX Quantum 3 (3): 030323. https://doi.org/10.1103/PRXQuantum.3.030323. 
