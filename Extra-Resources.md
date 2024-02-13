@@ -50,7 +50,7 @@ optimize and enhance existing computational algorithms for image classification,
 - Quantum internet - Teleportation of information without physical transmission. Entangled across space or time where changing something about one particle can change another, creating a transmission channel
 
 ## Software tools
-- Use [Snapshot](https://docs.pennylane.ai/en/stable/code/api/pennylane.[Snapshot](https://docs.pennylane.ai/en/stable/code/api/pennylane.Snapshot.html#pennylane.Snapshot).html#pennylane.Snapshot) to inspect quantum circuits and see how they change in each step.
+- Use [Snapshot](https://docs.pennylane.ai/en/stable/code/api/pennylane.Snapshot.html) to inspect quantum circuits and see how they change in each step.
 - [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org/) contains a list of algorithms that can inspire you.
 - [IBM Quantum Computer](https://quantum-computing.ibm.com/?fbclid=IwAR0qb-Ag2v4OGCOTl_NlsPmsTYOPhP5z9tdQGM2wVcY3h8toa05FBD6ofMY) gives you remote access to quantum computing technology.
 
@@ -95,50 +95,20 @@ A full chapter in quantum measurement, delivers a solid foundation for this topi
 ### For Stage -Three
 > At stage-three it's time to pick a specific direction based on your research interest! So, here's a list of well-clustered impactful papers covering some of the most popular research fields of quantum computing. We broadly divide them into the science behind quantum computing and its applications. 
 
-~~ recommend cutting this since its broadly picking 1 area when reader could be from any background ~~
-However if you haven't decided on a specific topic yet, you can't go wrong with Cluster-E 'General reading of Quantum Computing and Physics'. 
 
-#### Science of Quantum Computing
-Generalisation and Overparameterization 
-- Larocca, Martin, Nathan Ju, Diego Garc ́ıa-Mart ́ın, Patrick J. Coles, and M. Cerezo. 2021. “Theory of Overparametrization in Quantum Neural Networks.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2109.11676. 
-- Caro, Matthias C., Hsin-Yuan Huang, M. Cerezo, Kunal Sharma, Andrew Sornborger, Lukasz Cincio, and Patrick J. Coles. 2022. “Generalization in Quantum Machine Learning from Few Training Data.” Nature Communications 13 (1): 4919. https://www.nature.com/ articles/s41467-022-32550-3 
-
-##### Symmetry in quantum machine learning 
-- Larocca, Martin, Frederic Sauvage, Faris M. Sbahi, Guillaume Verdon, Patrick J. Coles, and M. Cerezo. 2022. “Group-Invariant Quantum Machine Learning.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2205.02261. 
-
-
-
-
-#### Cluster-C Quantum Error Correction/Detection 
-- Fowler, Austin G., Matteo Mariantoni, John M. Martinis, and Andrew N. Cleland. 2012. “Sur- face Codes: Towards Practical Large-Scale Quantum Computation.” Physical Review. A 86 (3): 032324. https://doi.org/10.1103/PhysRevA.86.032324 
-- How Space and Time Could Be a Quantum Error-Correcting Code.QuantaMagazine.https: //www.quantamagazine.org/how-space-and-time-could-be-a-quantum-error- correcting-code-20190103/ 
-- Kibe, Tanay, Prabha Mandayam, and Ayan Mukhopadhyay. 2022. “Holographic Spacetime, Black Holes and Quantum Error Correcting Codes: A Review.” The European Physical Journal C 82 (5): 463. https://doi.org/10.1140/epjc/s10052-022-10382-1 
-- Pastawski, Fernando, Beni Yoshida, Daniel Harlow, and John Preskill. 2015. “Holographic Quantum Error-Correcting Codes: Toy Models for the Bulk/boundary Correspondence.” Jour- nal of High Energy Physics 2015 (6). https://doi.org/10.1007/JHEP06(2015)149. 
-- Urbanek, Miroslav, Benjamin Nachman, and Wibe A. de Jong. 2020. “Error Detection on Quantum Computers Improving the Accuracy of Chemical Calculations.” Physical Review. A 102 (2): 022427. https://doi.org/10.1103/PhysRevA.102.022427 
-- Oscar Higgott. 2022. PyMatching: A Python Package for Decoding Quantum Codes with Minimum-Weight Perfect Matching. ACM Transactions on Quantum Computing 3, 3, Article 16 (September 2022), 16 pages. https://doi.org/10.1145/3505637 
-- FlamingPy, a cross-platform Python library with a variety of backends for efficient simu- lations of error correction in fault-tolerant quantum computers. https://github.com/XanaduAI/flamingpy 
-
-#### Cluster-D Quantum Computational Complexity
-- Bernstein, Ethan, and Umesh Vazirani. 1997. “Quantum Complexity Theory.” SIAM Journal on Computing 26 (5): 1411–73. https://doi.org/10.1137/S0097539796300921 
-- Watrous, John. 2008. “Quantum Computational Complexity.” arXiv [quant-Ph]. arXiv. http: //arxiv.org/abs/0804.3401. 
-- Chapman, Shira, and Giuseppe Policastro. 2022. “Quantum Computational Complexity from Quantum Information to Black Holes and Back.” The European Physical Journal C 82 (2): 128. https://doi.org/10.1140/epjc/s10052-022-10037-1 
-- Susskind, Leonard. Three Lectures on Complexity and Black Holes. Springer International Publishing. Accessed August 11, 2022. https://doi.org/10.1007/978-3-030-45109- 7 
-- Haferkamp, Jonas, Philippe Faist, Naga B. T. Kothakonda, Jens Eisert, and Nicole Yunger Halpern. 2022. “Linear Growth of Quantum Circuit Complexity.” Nature Physics 18 (5): 528–32. https://doi.org/10.1038/s41567-022-01539-6 
-
-#### Applications of Quantum Computing in Current research
+### Applications of Quantum Computing in Current Research
 
 #### Cluster-A Quantum Machine Learning
 > For cluster-A, since we already have Python packages like QNLP, you can run programming demonstrations on a suitable dataset. 
 
-Research Area | Prerequisites    | Relevant research[R]/tutorials[T]    
+Research Area |  Type (research[R]/tutorials[T]/code[C]) and relevant research areas    | Relevant Links
 --- | --- | --- 
-Quantum NLP | | [“Quantum Natural Language Processing on Near-Term Quantum Computers.”](http://arxiv.org/abs/2005.04147)   K. Meichanetzidis et al 2021[R]
-. | | [Quantum Natural Language Processing](https://medium.com/cambridge-quantum-computing/quantum-natural-language-processing-748d6f27b31d) Medium [T] 
-. | | - Coecke, Bob, Giovanni De Felice, Konstantinos Meichanetzidis, and Alexis Toumi. 2020. “Foundations for Near-Term Quantum Natural Language Processing.” https://arxiv. org/abs/2012.03755 
-. | | - Felice Konstantinos Meichanetzidis Stephen Clark Bob Coecke, Dimitri Kartsaklis Ian Fan Richie Yeung Anna Pearson Robin Lorenz Alexis Toumi Giovanni de. n.d. Lambeq: A High- Level Python Library for Quantum Natural Language Processing. Github. Accessed June 29, 2022. https://github.com/CQCL/lambeq. 
-. | | - Coecke,Bob,GiovannideFelice,KonstantinosMeichanetzidis,andAlexisToumi.2021.“How to Make Qubits Speak.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2107.06776. 
+Quantum NLP | Introductory Tutorial [T] | [An introduction to Quantum Natural Language Processing](https://medium.com/qiskit/an-introduction-to-quantum-natural-language-processing-7aa4cc73c674) IBM
+ . | Foundational paper [R]| [“Quantum Natural Language Processing on Near-Term Quantum Computers.”](http://arxiv.org/abs/2005.04147) K. Meichanetzidis et al 2021[R]
+. | Foundational paper [R] |  [“Foundations for Near-Term Quantum Natural Language Processing.”](https://arxiv.org/abs/2012.03755) Coecke et al.
+. | Popular Code Repo [C][T] |  ["Lambeq: A High- Level Python Library for Quantum Natural Language Processing"](https://github.com/CQCL/lambeq) Coeke et al
+. | Sentiment Analysis, hierarchical clustering [R]| [“How to Make Qubits Speak.”](http://arxiv.org/abs/2107.06776) Coecke et al
 .| | - Lorenz, Robin, Anna Pearson, Konstantinos Meichanetzidis, Dimitri Kartsaklis, and Bob Co- ecke. 2021. “QNLP in Practice: Running Compositional Models of Meaning on a Quantum Computer.” arXiv [cs.CL]. arXiv. http://arxiv.org/abs/2102.12846. 
-.| | - Waseem,MuhammadHamza,JonathonLiu,VincentWang-Mas ́cianica,andBobCoecke.2022. “Language-Independence of DisCoCirc’s Text Circuits: English and Urdu.” In End-to-End Compositional Models of Vector-Based Semantics, edited by Michael Moortgat And Wijn- holds, 50–60. Electronic Proceedings in Theoretical Computer Science. Open Publishing As- sociation. https://cgi.cse.unsw.edu.au/ ̃eptcs/paper.cgi?E2ECOMPVEC.7 
 Quantum neural networks | | - Henderson, M., Shakya, S., Pradhan, S. et al. Quanvolutional neural networks: powering image recognition with quantum circuits. Quantum Mach. Intell. 2, 2 (2020). https://doi. org/10.1007/s42484-020-00012-y 
 .| | - Mari, Andrea, Thomas R. Bromley, Josh Izaac, Maria Schuld, and Nathan Killoran. 2020. “Transfer Learning in Hybrid Classical-Quantum Neural Networks.” Quantum 4 (340): 340. https://quantum-journal.org/papers/q-2020-10-09-340/ 
  Quantum Kernel Method | :---: | - Liu, Junyu, Francesco Tacchino, Jennifer R. Glick, Liang Jiang, and Antonio Mezzacapo. 2022. “Representation Learning via Quantum Neural Tangent Kernels.” PRX Quantum 3 (3): 030323. https://doi.org/10.1103/PRXQuantum.3.030323. 
@@ -150,10 +120,17 @@ Quantum neural networks | | - Henderson, M., Shakya, S., Pradhan, S. et al. Quan
 .| |- Herrmann, J., Llima, S.M., Remm, A. et al. Realizing quantum convolutional neural networks on a superconducting quantum processor to recognize quantum phases. Nat Commun 13, 4144 (2022). https://doi.org/10.1038/s41467-022-31679-5 
 
 
+#### Cluster B Applications of Quantum computing in biology
 
 
+ Research Area | Prerequisites    | Relevant research    
+--- | --- | --- 
+ Protein Folding  | :---: | :---: 
+ Sequence Alignment | 301   | 283   
+ Protein-DNA binding data|  |  
 
-#### Cluster-E Quantum Computing in natural sciences
+
+#### Cluster-C Quantum Computing and Natural Sciences
 Research Area | Prerequisites    | Relevant research/tutorials  
 --- | --- | ---   
 Physics | | - Preskill, John. 2022. “The Physics of Quantum Information.” arXiv [quant-Ph]. arXiv. http: //arxiv.org/abs/2208.08064. 
@@ -163,16 +140,43 @@ Physics | | - Preskill, John. 2022. “The Physics of Quantum Information.” ar
 .| | - Bhattacharyya, Arpan, Lata Kh Joshi, and Bhuvanesh Sundar. 2022. “Quantum Informa- tion Scrambling: From Holography to Quantum Simulators.” The European Physical Journal C 82 (5): 458. https://link.springer.com/article/10.1140/epjc/s10052-022- 10377-y 
 .| | - Swingle, Brian. 2018. “Spacetime from Entanglement.” Annual Review of Condensed Mat- ter Physics 9 (1): 345–58. https://www.annualreviews.org/doi/10.1146/annurev- conmatphys-033117-054219 
 .| | - Halpern, Nicole Yunger. 2018. “Quantum Steampunk: Quantum Information, Thermody- namics, Their Intersection, and Applications Thereof across Physics.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/1807.09786. 
+***
+Leonard. Three Lectures on Complexity and Black Holes. Springer International Publishing. Accessed August 11, 2022. https://doi.org/10.1007/978-3-030-45109- 7 
+- Haferkamp, Jonas, Philippe Faist, Naga B. T. Kothakonda, Jens Eisert, and Nicole Yunger Halpern. 2022. “Linear Growth of Quantum Circuit Complexity.” Nature Physics 18 (5): 528–32. https://doi.org/10.1038/s41567-022-01539-6 
 
 
 
-#### Cluster F Applications of Quantum computing in biology
 
-
- Research Area | Prerequisites    | Relevant research    
---- | --- | --- 
- Protein Folding  | :---: | :---: 
- Sequence Alignment | 301   | 283   
- Protein-DNA binding data|  |  
  
 
+### Science of Quantum Computing
+
+#### Cluster-D Quantum Error Correction/Detection 
+- Fowler, Austin G., Matteo Mariantoni, John M. Martinis, and Andrew N. Cleland. 2012. “Sur- face Codes: Towards Practical Large-Scale Quantum Computation.” Physical Review. A 86 (3): 032324. https://doi.org/10.1103/PhysRevA.86.032324 
+- How Space and Time Could Be a Quantum Error-Correcting Code.QuantaMagazine.https: //www.quantamagazine.org/how-space-and-time-could-be-a-quantum-error- correcting-code-20190103/ 
+- Kibe, Tanay, Prabha Mandayam, and Ayan Mukhopadhyay. 2022. “Holographic Spacetime, Black Holes and Quantum Error Correcting Codes: A Review.” The European Physical Journal C 82 (5): 463. https://doi.org/10.1140/epjc/s10052-022-10382-1 
+- Pastawski, Fernando, Beni Yoshida, Daniel Harlow, and John Preskill. 2015. “Holographic Quantum Error-Correcting Codes: Toy Models for the Bulk/boundary Correspondence.” Jour- nal of High Energy Physics 2015 (6). https://doi.org/10.1007/JHEP06(2015)149. 
+- Urbanek, Miroslav, Benjamin Nachman, and Wibe A. de Jong. 2020. “Error Detection on Quantum Computers Improving the Accuracy of Chemical Calculations.” Physical Review. A 102 (2): 022427. https://doi.org/10.1103/PhysRevA.102.022427 
+- Oscar Higgott. 2022. PyMatching: A Python Package for Decoding Quantum Codes with Minimum-Weight Perfect Matching. ACM Transactions on Quantum Computing 3, 3, Article 16 (September 2022), 16 pages. https://doi.org/10.1145/3505637 
+- FlamingPy, a cross-platform Python library with a variety of backends for efficient simu- lations of error correction in fault-tolerant quantum computers. https://github.com/XanaduAI/flamingpy 
+
+#### Cluster-E Quantum Computational Complexity
+- Bernstein, Ethan, and Umesh Vazirani. 1997. “Quantum Complexity Theory.” SIAM Journal on Computing 26 (5): 1411–73. https://doi.org/10.1137/S0097539796300921 
+- Watrous, John. 2008. “Quantum Computational Complexity.” arXiv [quant-Ph]. arXiv. http: //arxiv.org/abs/0804.3401. 
+- Chapman, Shira, and Giuseppe Policastro. 2022. “Quantum Computational Complexity from Quantum Information to Black Holes and Back.” The European Physical Journal C 82 (2): 128. https://doi.org/10.1140/epjc/s10052-022-10037-1 
+- Susskind, 
+
+### Improvements in quantum computing theory techniques
+
+Generalisation and Overparameterization 
+- Larocca, Martin, Nathan Ju, Diego Garc ́ıa-Mart ́ın, Patrick J. Coles, and M. Cerezo. 2021. “Theory of Overparametrization in Quantum Neural Networks.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2109.11676. 
+- Caro, Matthias C., Hsin-Yuan Huang, M. Cerezo, Kunal Sharma, Andrew Sornborger, Lukasz Cincio, and Patrick J. Coles. 2022. “Generalization in Quantum Machine Learning from Few Training Data.” Nature Communications 13 (1): 4919. https://www.nature.com/ articles/s41467-022-32550-3 
+
+##### Symmetry in quantum machine learning 
+- Larocca, Martin, Frederic Sauvage, Faris M. Sbahi, Guillaume Verdon, Patrick J. Coles, and M. Cerezo. 2022. “Group-Invariant Quantum Machine Learning.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2205.02261. 
+
+
+
+
+
+***
