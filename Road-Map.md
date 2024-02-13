@@ -69,14 +69,16 @@ In this , **Quantum Gate & Circuits**, and **Quantum Measurement** is what we wi
 - Again, it will be based on your intention. If you just want to run some basic simulations, then a general idea of how those algorithms works would be enough. However if you want to dig deeper, I would highly recommend watching all of the videos in stage-two, especially the public lecture delivered by Lucas Hackl.
 
 ## Final Stage: Practical applications and further directions
-> Now, if you have finished the previous stages, you can start progressing to concepts such as quantum machine learning models. Of course there are many other potential applications, which have been listed in the extra reading section. Quantum machine learning is a suggested entry point simply because it doesn't actually need you to have access to a quantum computer, rather it allows for simulations and models based on python packages. 
+> Now, if you have finished the previous stages, you can start progressing to concepts such as quantum machine learning models. This is a stepping point into further applications which are detailed on the stage 3 section of our wiki along with applications in other areas such as biology and and science behind quantum computing as well. 
 
-- [Pennylane Packages ](https://pennylane.ai) and [Tensorflow in QML](https://www.tensorflow.org/quantum) are most commonly used QML packages, you should defiantly read though those instructions. 
-- [Pennylane Free Tutorials](https://pennylane.ai/qml/) This is the best starting point for QML, a beginner-friendly tutorials that covers most of the important topics in QML, with python code as well. It also covering some of the basic concepts that we mentioned in stages ahead. 
-- [Kernel-based training of quantum models with Scikit](https://pennylane.ai/qml/demos/tutorial_kernel_based_training) This free tutorial provides a how kernel methods works on Quantum machine, which is a powerful technique used widely in data science. 
+- [Pennylane Packages ](https://pennylane.ai) and [Tensorflow in QML](https://www.tensorflow.org/quantum) are most commonly used QML packages, you should defiantly read through those instructions. 
+- [Quantum Machine Learning by Qiskit](https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) Lectures in QML by IBM, taking you from Qubits to QML. Lectures are ~1 hour and can be watched selectively based on what areas are being explored 
+- [QML introduction](https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) This is also a whole series of short videos from an independent youtube that introduces QML. 
+- [Pennylane Free Tutorials](https://pennylane.ai/qml/) This is the best starting point for QML, a beginner-friendly tutorials that covers most of the important topics in QML, with python code as well. 
 - [Quantum Convolutional Neural Networks.](https://pennylane.ai/qml/glossary/qcnn.html) See how CNN, a famous image classification model applies on quantum machine. 
-- [Quantum Machine Learning by Qiskit](https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) This is a full series of lectures in QML, taking you all the way from Qubits to QML. Each lecture is approximately one hour long thus you can watch them selectively. 
-- [QML introduction](https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) This is also a whole series of short videos that introduces QML. 
+
+Research from different areas is compiled in [extra resources stage 3 section](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Extra-Resources#for-stage--three)
+
 
 
 
