@@ -24,7 +24,7 @@
 - For people who prefer a structured delivery of content from a single source, try this [2min introductory video](https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg&ab_channel=QuantumML) and if you like it, feel free to follow along with [this channel](https://www.youtube.com/playlist?list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) which contains a comprehensive collection of quantum computing topics up to quantum machine learning.
 - Another option for a structured delivery of content from a single source is [this channel](https://www.youtube.com/playlist?list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) covering everything from qubits to quantum machine learning. [Here](https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI&ab_channel=Qiskit) is the first video in the channel which you can watch to see if you like the structure.
 - Another option for a structured delivery of content is via Linkedin's [Quantum Computing Courses](https://www.linkedin.com/learning/search?keywords=quantum%20computing). Sign up for a free trial of premium to get access.
-- For people with a mathematical background who want to explore more theoretical concepts, please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files) for further readings.
+- For people with a mathematical background who want to explore more theoretical concepts, please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Extra-Resources#extra-readings) for further readings.
 
 ### Can I skip stage-zero?
 - Sadly no, no matter what you intend in the field of quantum computing, a basic understanding of qubits is a must. 
