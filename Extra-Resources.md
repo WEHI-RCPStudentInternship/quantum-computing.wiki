@@ -1,78 +1,4 @@
- ## Definition List
-
-**Qubit**
-Subatomic particles that move rapidly between states.
-Example: electrons that change between spin states.
  
-**Superposition**
-Analogy: When a coin is being flipped, it is in a state of superposition between its two faces; heads and tails. Similarly, qubits in their natural states exist a superposition of both their up and down (0 or 1) states. However, when the coin is stopped, or the qubit is measured, it can only exist in a definitive pure state.
-
-**Entanglement**
-When 2 or more qubits are in a closed state of superposition. Their final outcomes when measured, are mathematically related
- 
-**Interference**
-What qubit amplitudes do when you add them up (constructive and destructive interference).
- 
-**Wave function collapse**
-A wave function in superposition of a few states is reduced to a single state. Occurs in qubits from measurement.
- 
-**Error Mitigation**
-Add different amounts of noise and extrapolate to what the answer would be if there was no noise
- 
-**Ket 0 |0> and Ket 1 |1>**
-Notation encoding the state of a system. During superposition, a complex linear combination of these states is used.
- 
-**Ket +**
-Qubit is in equal superposition of ket 0 and ket 1, thus has a 50% probability of being each state when measured.
- 
-**Bell States**
-Specific quantum states of two qubits that represent the simplest (and maximal) examples of quantum entanglement
- 
-**Algorithm**
-a step-by-step procedure to perform a calculation, or a sequence of instructions to solve a problem, where each step can be performed on a computer.
- 
-**Quantum algorithm**
-An algorithm that involves entanglement and/or superposition.
-A sequence of quantum gates performed on one or more qubits that harness interference to change quantum states that boosts the probability of creating deterministic behaviour from entangled qubits.
-
-## Application Ideas
-- AI (more power for forward and back propagation) - people with machine learning experience would be helpful
-- Neural models - down to molecular scale
-- Speed up the time it takes to train or evaluate a machine learning model.
-optimize and enhance existing computational algorithms for image classification, traffic management, or product design,
-- Bioinformatics has a lot of stochasticity (example alphafolds) which may be able to be tackled better with quantum computers than traditonal
-- Good at simulating natural world - quantum behaviour/stochastic behaviour. Might be able to overtake traditional computers best stochastic approximation; Bayesian theory.
-- Design and analysis of chemical compounds for medicine and agriculture - Quantum computing will help describe all of the quantum properties of all the atoms in the molecules (difficult computation for traditional computers
-- Quantum computers operate using the same properties that its trying to simulate
-- DNA sequence alignment - Quantum computing could create synthetic dna sequence with more genetic diversity - using caucasian dna as sample and use other versions to create stochastic process and triangulate how to jump between them -> build a non-european reference genome from WGS. Grab singapore whole genome sequencing and reverse engineer a reference sequencing
-- Enable a perfectly secure exchange of private messages,
-- ​​Encryption application - Hackers could not copy the encryption key secretly and perfectly due to quantum uncertainty
-- Quantum internet - Teleportation of information without physical transmission. Entangled across space or time where changing something about one particle can change another, creating a transmission channel
-
-## Software tools
-- Use [Snapshot](https://docs.pennylane.ai/en/stable/code/api/pennylane.Snapshot.html) to inspect quantum circuits and see how they change in each step.
-- [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org/) contains a list of algorithms that can inspire you.
-- [IBM Quantum Computer](https://quantum-computing.ibm.com/?fbclid=IwAR0qb-Ag2v4OGCOTl_NlsPmsTYOPhP5z9tdQGM2wVcY3h8toa05FBD6ofMY) gives you remote access to quantum computing technology.
-
-## Technical diary
-[How to install python](https://www.youtube.com/watch?v=M323OL6K5vs)
-[How to install PennyLane | PennyLane Tutorial](https://youtube.com/watch?v=RDdYapLntbE)
-When "jupyter command can not be found", click [here](https://stackoverflow.com/questions/35313876/after-installing-with-pip-jupyter-command-not-found) because the issue may be you have python3 and not python installed.
-
-## List of questions/future topics for exploration
-- How do you entangle qubits?
-- Can you detangle qubits, or interfere with the quantum state of one of the entangled qubits to see if that affects the entanglement?
-- Is there downside in creating a highly entangled (lots of qubit) system?
-- Why does measuring qubit state collapse the system?
-
-## Extra Readings
-
-> The following extra readings provides mathematical explanations of all the important concepts appearing in the roadmap, assuming that the reader has  knowledges in:
-- Calculus 2 
-- Linear Algebra
-- Physics 2
-
-
 ### For Stage-Zero
 
 - [The Bloch sphere and Hopf fibrations.pdf](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12505765/The.Bloch.sphere.and.Hopf.fibrations.pdf). 6-pages long reading, that illustrates the mathematical properties of the Bloch Sphere and Hopf with simple examples. 
@@ -186,6 +112,80 @@ Generalisation and Overparameterization
 - Larocca, Martin, Frederic Sauvage, Faris M. Sbahi, Guillaume Verdon, Patrick J. Coles, and M. Cerezo. 2022. “Group-Invariant Quantum Machine Learning.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2205.02261. 
 
 
+
+## Definition List
+
+**Qubit**
+Subatomic particles that move rapidly between states.
+Example: electrons that change between spin states.
+ 
+**Superposition**
+Analogy: When a coin is being flipped, it is in a state of superposition between its two faces; heads and tails. Similarly, qubits in their natural states exist a superposition of both their up and down (0 or 1) states. However, when the coin is stopped, or the qubit is measured, it can only exist in a definitive pure state.
+
+**Entanglement**
+When 2 or more qubits are in a closed state of superposition. Their final outcomes when measured, are mathematically related
+ 
+**Interference**
+What qubit amplitudes do when you add them up (constructive and destructive interference).
+ 
+**Wave function collapse**
+A wave function in superposition of a few states is reduced to a single state. Occurs in qubits from measurement.
+ 
+**Error Mitigation**
+Add different amounts of noise and extrapolate to what the answer would be if there was no noise
+ 
+**Ket 0 |0> and Ket 1 |1>**
+Notation encoding the state of a system. During superposition, a complex linear combination of these states is used.
+ 
+**Ket +**
+Qubit is in equal superposition of ket 0 and ket 1, thus has a 50% probability of being each state when measured.
+ 
+**Bell States**
+Specific quantum states of two qubits that represent the simplest (and maximal) examples of quantum entanglement
+ 
+**Algorithm**
+a step-by-step procedure to perform a calculation, or a sequence of instructions to solve a problem, where each step can be performed on a computer.
+ 
+**Quantum algorithm**
+An algorithm that involves entanglement and/or superposition.
+A sequence of quantum gates performed on one or more qubits that harness interference to change quantum states that boosts the probability of creating deterministic behaviour from entangled qubits.
+
+## Application Ideas
+- AI (more power for forward and back propagation) - people with machine learning experience would be helpful
+- Neural models - down to molecular scale
+- Speed up the time it takes to train or evaluate a machine learning model.
+optimize and enhance existing computational algorithms for image classification, traffic management, or product design,
+- Bioinformatics has a lot of stochasticity (example alphafolds) which may be able to be tackled better with quantum computers than traditonal
+- Good at simulating natural world - quantum behaviour/stochastic behaviour. Might be able to overtake traditional computers best stochastic approximation; Bayesian theory.
+- Design and analysis of chemical compounds for medicine and agriculture - Quantum computing will help describe all of the quantum properties of all the atoms in the molecules (difficult computation for traditional computers
+- Quantum computers operate using the same properties that its trying to simulate
+- DNA sequence alignment - Quantum computing could create synthetic dna sequence with more genetic diversity - using caucasian dna as sample and use other versions to create stochastic process and triangulate how to jump between them -> build a non-european reference genome from WGS. Grab singapore whole genome sequencing and reverse engineer a reference sequencing
+- Enable a perfectly secure exchange of private messages,
+- ​​Encryption application - Hackers could not copy the encryption key secretly and perfectly due to quantum uncertainty
+- Quantum internet - Teleportation of information without physical transmission. Entangled across space or time where changing something about one particle can change another, creating a transmission channel
+
+## Software tools
+- Use [Snapshot](https://docs.pennylane.ai/en/stable/code/api/pennylane.Snapshot.html) to inspect quantum circuits and see how they change in each step.
+- [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org/) contains a list of algorithms that can inspire you.
+- [IBM Quantum Computer](https://quantum-computing.ibm.com/?fbclid=IwAR0qb-Ag2v4OGCOTl_NlsPmsTYOPhP5z9tdQGM2wVcY3h8toa05FBD6ofMY) gives you remote access to quantum computing technology.
+
+## Technical diary
+[How to install python](https://www.youtube.com/watch?v=M323OL6K5vs)
+[How to install PennyLane | PennyLane Tutorial](https://youtube.com/watch?v=RDdYapLntbE)
+When "jupyter command can not be found", click [here](https://stackoverflow.com/questions/35313876/after-installing-with-pip-jupyter-command-not-found) because the issue may be you have python3 and not python installed.
+
+## List of questions/future topics for exploration
+- How do you entangle qubits?
+- Can you detangle qubits, or interfere with the quantum state of one of the entangled qubits to see if that affects the entanglement?
+- Is there downside in creating a highly entangled (lots of qubit) system?
+- Why does measuring qubit state collapse the system?
+
+## Extra Readings
+
+> The following extra readings provides mathematical explanations of all the important concepts appearing in the roadmap, assuming that the reader has  knowledges in:
+- Calculus 2 
+- Linear Algebra
+- Physics 2
 
 
 
