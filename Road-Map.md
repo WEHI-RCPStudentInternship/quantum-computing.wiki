@@ -77,7 +77,23 @@ In this , **Quantum Gate & Circuits**, and **Quantum Measurement** is what we wi
 - [Pennylane Free Tutorials](https://pennylane.ai/qml/) This is the best starting point for QML, a beginner-friendly tutorials that covers most of the important topics in QML, with python code as well. 
 - [Quantum Convolutional Neural Networks.](https://pennylane.ai/qml/glossary/qcnn.html) See how CNN, a famous image classification model applies on quantum machine. 
 
-Research from different areas is compiled in [extra resources stage 3 section](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Extra-Resources#for-stage--three)
+Research from different areas is compiled in [extra resources stage 3 section](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Extra-Resources#for-stage--three). Areas explored include: 
+* Quantum machine learning
+  * Quantum Neural Networks 
+  * Quantum NLP
+  * Quantum CNN 
+  * Quantum Kernel Method
+* Applications in biology
+  * Protein Folding Problem
+  * Sequence Alignment
+  * Protein-DNA Binding 
+* Applications in other natural sciences
+  * Physics
+  * Chemistry 
+* Science behind quantum computing and theoretical improvements
+  * Quantum error mitigation
+  * Quantum Computational Complexity
+
 
 
 
