@@ -150,7 +150,7 @@ a step-by-step procedure to perform a calculation, or a sequence of instructions
 An algorithm that involves entanglement and/or superposition.
 A sequence of quantum gates performed on one or more qubits that harness interference to change quantum states that boosts the probability of creating deterministic behaviour from entangled qubits.
 
-## Application Ideas
+## Further Application Ideas
 - AI (more power for forward and back propagation) - people with machine learning experience would be helpful
 - Neural models - down to molecular scale
 - Speed up the time it takes to train or evaluate a machine learning model.
