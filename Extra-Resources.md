@@ -106,13 +106,14 @@ Research Area |  Type (research[R]/tutorials[T]/code[C]) and relevant research a
 Quantum neural networks | | - Henderson, M., Shakya, S., Pradhan, S. et al. Quanvolutional neural networks: powering image recognition with quantum circuits. Quantum Mach. Intell. 2, 2 (2020). https://doi. org/10.1007/s42484-020-00012-y 
 .| | - Mari, Andrea, Thomas R. Bromley, Josh Izaac, Maria Schuld, and Nathan Killoran. 2020. “Transfer Learning in Hybrid Classical-Quantum Neural Networks.” Quantum 4 (340): 340. https://quantum-journal.org/papers/q-2020-10-09-340/ 
 
-|   | 
+*** |  ***    | ***
 --- | --- | --- 
  Quantum Kernel Method | :---: | - Liu, Junyu, Francesco Tacchino, Jennifer R. Glick, Liang Jiang, and Antonio Mezzacapo. 2022. “Representation Learning via Quantum Neural Tangent Kernels.” PRX Quantum 3 (3): 030323. https://doi.org/10.1103/PRXQuantum.3.030323. 
 .| | - Schuld, Maria. 2021. “Supervised Quantum Machine Learning Models Are Kernel Methods.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2101.11020. 
 .| | - Shirai, Norihito, Kenji Kubo, Kosuke Mitarai, and Keisuke Fujii. 2021. “Quantum Tangent Kernel.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2111.02951. 
 .| | - Liu,Y.,Arunachalam,S.&Temme,K.A rigorous and robust quantum speed-up insupervised machine learning. Nat. Phys. 17, 1013–1017 (2021). https://doi.org/10.1038/s41567- 021-01287-z 
-|   | 
+
+*** |  ***    | ***
 --- | --- | --- 
 Quantum NLP | Introductory Tutorial [T] | [An introduction to Quantum Natural Language Processing](https://medium.com/qiskit/an-introduction-to-quantum-natural-language-processing-7aa4cc73c674) IBM
  . | Foundational paper [R]| [“Quantum Natural Language Processing on Near-Term Quantum Computers.”](http://arxiv.org/abs/2005.04147) K. Meichanetzidis et al 2021[R]
@@ -122,10 +123,9 @@ Quantum NLP | Introductory Tutorial [T] | [An introduction to Quantum Natural La
 .| Text classification, meaning classification, relative pronoun [R]  | [“QNLP in Practice: Running Compositional Models of Meaning on a Quantum Computer.”](http://arxiv.org/abs/2102.12846) Lorenz et al. 
 
 
-
-|   | 
+*** |  ***    | ***
 --- | --- | --- 
- Quantum Convolutional Neural Networks | 301   | - Cong, I., Choi, S. & Lukin, M.D. Quantum convolutional neural networks. Nat. Phys. 15, 1273–1278 (2019). https://arxiv.org/pdf/1810.03787.pdf
+ Quantum Computer Vision | Foundational paper on CNN [R]   | - Cong, I., Choi, S. & Lukin, M.D. Quantum convolutional neural networks. Nat. Phys. 15, 1273–1278 (2019). https://arxiv.org/pdf/1810.03787.pdf
 .| | - Pesah, Arthur, M. Cerezo, Samson Wang, Tyler Volkoff, Andrew T. Sornborger, and Patrick J. Coles. n.d. “Absence of Barren Plateaus in Quantum Convolutional Neural Networks.” Physical Review X 11 (4): 041011. https://doi.org/10.1103/PhysRevX.11.041011 
 .| |- Herrmann, J., Llima, S.M., Remm, A. et al. Realizing quantum convolutional neural networks on a superconducting quantum processor to recognize quantum phases. Nat Commun 13, 4144 (2022). https://doi.org/10.1038/s41467-022-31679-5 
 
