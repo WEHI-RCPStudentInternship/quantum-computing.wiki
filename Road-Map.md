@@ -65,8 +65,6 @@ In this , **Quantum Gate & Circuits**, and **Quantum Measurement** is what we wi
 - [Quantum Fourier transform](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568085/Quantum_Computing_Lecture_9.pdf) These lecture slides explains how the Fast Fourier transform is applied in Quantum Computing. **Quantum Fourier Transform | Quantum Circuit | Notation | Mathematical Derivation | Inverse Quantum Fourier Transform | Quantum Phase Estimation | Oracle Function | Linear Algebra**
 
 
-_For people with a mathematical background who desire to read more related theoretical concepts,_ please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files) _for extra readings._
-
 ### Can I skip Stage-two?
 - Again, it will be based on your intention. If you just want to run some basic simulations, then a general idea of how those algorithms works would be enough. However if you want to dig deeper, I would highly recommend watching all of the videos in stage-two, especially the public lecture delivered by Lucas Hackl.
 
@@ -80,7 +78,6 @@ _For people with a mathematical background who desire to read more related theor
 - [Quantum Machine Learning by Qiskit](https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) This is a full series of lectures in QML, taking you all the way from Qubits to QML. Each lecture is approximately one hour long thus you can watch them selectively. 
 - [QML introduction](https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) This is also a whole series of short videos that introduces QML. 
 
-_Additional tools can be accessed in the extra resources section_ [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Extra-Resources#software-tools).
 
 
 
