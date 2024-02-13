@@ -1,4 +1,4 @@
-## Stage-Zero: The Qubit & Quantum Computing Basics 
+## Stage-Zero: The Qubit & Quantum Computing Basics from Keti Zhang
 
 > At **State - Zero**, we will be providing some great resources for you to get start with, in particular, help you to understand what is a **Qubit**, which is the fundamental building block of quantum computing. No matter your desired destination in the field of quantum computing, this will be the starting point of entry. 
  
@@ -19,12 +19,6 @@
 - [Short Video on Quantum Computing Noise Breakthrough](https://www.youtube.com/shorts/O1dLluhZygQ). **Noise | Error Mitigation**
 
 
-### Other Stage Zero options
-
-- For people who prefer a structured delivery of content from a single source, try this [2min introductory video](https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg&ab_channel=QuantumML) and if you like it, feel free to follow along with [this channel](https://www.youtube.com/playlist?list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) which contains a comprehensive collection of quantum computing topics up to quantum machine learning.
-- Another option for a structured delivery of content from a single source is [this channel](https://www.youtube.com/playlist?list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) covering everything from qubits to quantum machine learning. [Here](https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI&ab_channel=Qiskit) is the first video in the channel which you can watch to see if you like the structure.
-- Another option for a structured delivery of content is via Linkedin's [Quantum Computing Courses](https://www.linkedin.com/learning/search?keywords=quantum%20computing). Sign up for a free trial of premium to get access.
-- For people with a mathematical background who want to explore more theoretical concepts, please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Extra-Resources#extra-readings) for further readings.
 
 ### Can I skip stage-zero?
 - Sadly no, no matter what you intend in the field of quantum computing, a basic understanding of qubits is a must. 
@@ -32,7 +26,19 @@
 ***
 
 ## Stage-One: Fundamentals of Quantum Computing
-> After you have a brief understanding of a qubit, and truely accept the fact that in quantum world things just don't work in the way we might expect, we shall move to some of the more advance topics. In particular, **Quantum Gate & Circuits**, and **Quantum Measurement**.
+> After you have a brief understanding of a qubit, and truely accept the fact that in quantum world things just don't work in the way we might expect, we shall move to some of the more advanced topics.  We have provided a few different ways to explore from this point on, to help you find an option that most closely fits your learning style.
+
+
+### Multiple Stage-One "electives" to choose from
+
+- For people who prefer a structured delivery of content from a single source, try this [2min introductory video](https://www.youtube.com/watch?v=QtWCmO_KIlg&list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg&ab_channel=QuantumML) and if you like it, feel free to follow along with [this channel](https://www.youtube.com/playlist?list=PLmRxgFnCIhaMgvot-Xuym_hn69lmzIokg) which contains a comprehensive collection of quantum computing topics up to quantum machine learning.
+- Another option for a structured delivery of content from a single source is [this channel](https://www.youtube.com/playlist?list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI) covering everything from qubits to quantum machine learning. [Here](https://www.youtube.com/watch?v=xgA4Dx_7q34&list=PLOFEBzvs-VvqJwybFxkTiDzhf5E11p8BI&ab_channel=Qiskit) is the first video in the channel which you can watch to see if you like the structure.
+- Another option for a structured delivery of content is via Linkedin's [Quantum Computing Courses](https://www.linkedin.com/learning/search?keywords=quantum%20computing). Sign up for a free trial of premium to get access.
+- For people with a mathematical background who want to explore more theoretical concepts, please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Extra-Resources#extra-readings) for further readings.
+
+## Original Stage-One: Fundamentals of Quantum Computing by Keti Zhang
+
+In this , **Quantum Gate & Circuits**, and **Quantum Measurement** is what we will focus on.
 
 - [Quantum Algorithm Introduction](https://www.quantum-inspire.com/kbase/what-is-a-quantum-algorithm). Brief explanation and video introducing foundations of quantum computing. **Quantum Algorithm | Quantum Circuit**
 - [Logic Gates Rotate Qubits](https://www.youtube.com/watch?v=ZBaXPY_0TNI) 8 mins long. This video explains the strange effects of quantum logical gates, a further understanding on the nature of qubits. **Logic Gates | Measurement | Bloch Sphere Model | Visual Representation**
@@ -44,15 +50,10 @@
 - [Quantum computing for Business Managers](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12644185/3-What-Business-Managers-Should-Know-About-Quantum-Computing.pdf) This paper provide a non-technical explanation of quantum computing from a business manager perspective, by illustrating multiple real world applications and it's potentials. Good starting point. **Quantum Algorithms | Amplitude Amplification | Quantum Fourier Transform | Quantum Walks | Applications**
 
 
-### Other Stage One options
-
-- For people with a mathematical background and desire to read more related theoretical concepts, please visit [here](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Files). We have provided extra readings in related topics.
-
-
 ### Can I skip Stage-one?
 - It will be based on your intention, if you want to read and understand academic papers in quantum computing, then stage-one is a must as it provides some fundamental matrix representations and calculations of qubits which researchers use all the time. It also consists of some core concepts such as logic gates and circuits which is essential to fully understand stage-two. 
 
-## Stage-Two: Intermediate Quantum Concepts
+## Stage-Two: Intermediate Quantum Concepts from Keti Zhang
 > At this stage we could enter the heart of quantum computing, why it's fast? Why it's useful? What's the disadvantages? It all lies in the topic of **Quantum Algorithms** and **Quantum Error correction**. 
 
 - [Grover's Algorithm ](https://www.youtube.com/watch?v=hK6BBluTGhU) 9 mins long, illustrating the basic properties of Grover's algorithm. **Grover's Algorithm | Superposition | Unstructured Search | Oracle Function | Quantum Circuit | Notation | Qubit Amplitude | Qubit Probability**
