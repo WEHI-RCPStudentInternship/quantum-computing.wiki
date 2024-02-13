@@ -26,7 +26,7 @@
 ***
 
 ## Stage-One: Fundamentals of Quantum Computing
-> After you have a brief understanding of a qubit, and truely accept the fact that in quantum world things just don't work in the way we might expect, we shall move to some of the more advanced topics.  We have provided a few different ways to explore from this point on, to help you find an option that most closely fits your learning style.
+> After you have a brief understanding of a qubit, and truely accept the fact that in quantum world things just don't work in the way we might expect, we shall move to some of the more advanced topics.  We have provided a few different ways to explore from this point on, to help you find an option "like an elective" that most closely fits your learning style.
 
 
 ### Multiple Stage-One "electives" to choose from
