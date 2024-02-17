@@ -24,20 +24,15 @@ A full chapter in quantum measurement, delivers a solid foundation for this topi
 
 ### Applications of Quantum Computing in Current Research
 
-#### Cluster-A Quantum Machine Learning
-> For cluster-A, since we already have Python packages like QNLP, you can run programming demonstrations on a suitable dataset. 
+#### Cluster-A: Quantum Machine Learning
+> For cluster-A, since we already have Python packages like QNLP, you can run programming demonstrations on a suitable dataset. We reccomend starting with [Quantum Machine Learning for Data Scientists](https://arxiv.org/pdf/1804.10068.pdf) Kopczyk et al for professionals coming from a data science background. 
 
-Research Area |  Type (research[R]/tutorials[T]/code[C]) and relevant research areas    | Relevant Links
+Research Area |  Type (research[R]/tutorials[T]/code[C]), relevant research areas, prerequisites | Relevant Links
 --- | --- | --- 
-Quantum neural networks | | - Henderson, M., Shakya, S., Pradhan, S. et al. Quanvolutional neural networks: powering image recognition with quantum circuits. Quantum Mach. Intell. 2, 2 (2020). https://doi. org/10.1007/s42484-020-00012-y 
-.| | - Mari, Andrea, Thomas R. Bromley, Josh Izaac, Maria Schuld, and Nathan Killoran. 2020. “Transfer Learning in Hybrid Classical-Quantum Neural Networks.” Quantum 4 (340): 340. https://quantum-journal.org/papers/q-2020-10-09-340/ 
+Quantum neural networks | Introductory Turorial [T][C] | [Qiskit Community Tutourial on QNN](https://qiskit-community.github.io/qiskit-machine-learning/tutorials/01_neural_networks.html) 
+. | Foundational Paper [R]| [Training Deep Quantum Neural Networks](https://www.nature.com/articles/s41467-020-14454-2) Beer et al. 
+.| Transfer learning, Hybrid algorithms [R]|  [“Transfer Learning in Hybrid Classical-Quantum Neural Networks.”](https://quantum-journal.org/papers/q-2020-10-09-340/) Mari et al.
 
-*** |  ***    | ***
---- | --- | --- 
- Quantum Kernel Method | :---: | - Liu, Junyu, Francesco Tacchino, Jennifer R. Glick, Liang Jiang, and Antonio Mezzacapo. 2022. “Representation Learning via Quantum Neural Tangent Kernels.” PRX Quantum 3 (3): 030323. https://doi.org/10.1103/PRXQuantum.3.030323. 
-.| | - Schuld, Maria. 2021. “Supervised Quantum Machine Learning Models Are Kernel Methods.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2101.11020. 
-.| | - Shirai, Norihito, Kenji Kubo, Kosuke Mitarai, and Keisuke Fujii. 2021. “Quantum Tangent Kernel.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2111.02951. 
-.| | - Liu,Y.,Arunachalam,S.&Temme,K.A rigorous and robust quantum speed-up insupervised machine learning. Nat. Phys. 17, 1013–1017 (2021). https://doi.org/10.1038/s41567- 021-01287-z 
 
 *** |  ***    | ***
 --- | --- | --- 
@@ -55,15 +50,37 @@ Quantum NLP | Introductory Tutorial [T] | [An introduction to Quantum Natural La
 .| | - Pesah, Arthur, M. Cerezo, Samson Wang, Tyler Volkoff, Andrew T. Sornborger, and Patrick J. Coles. n.d. “Absence of Barren Plateaus in Quantum Convolutional Neural Networks.” Physical Review X 11 (4): 041011. https://doi.org/10.1103/PhysRevX.11.041011 
 .| |- Herrmann, J., Llima, S.M., Remm, A. et al. Realizing quantum convolutional neural networks on a superconducting quantum processor to recognize quantum phases. Nat Commun 13, 4144 (2022). https://doi.org/10.1038/s41467-022-31679-5 
 
+- Henderson, M., Shakya, S., Pradhan, S. et al. Quanvolutional neural networks: powering image recognition with quantum circuits. Quantum Mach. Intell. 2, 2 (2020). https://doi. org/10.1007/s42484-020-00012-y 
 
-#### Cluster B Applications of Quantum computing in biology
-
-
- Research Area | Prerequisites    | Relevant research    
+*** |  ***    | ***
 --- | --- | --- 
- Protein Folding  | :---: | :---: 
- Sequence Alignment | 301   | 283   
- Protein-DNA binding data|  |  
+ Quantum Kernel Method | :---: | - Liu, Junyu, Francesco Tacchino, Jennifer R. Glick, Liang Jiang, and Antonio Mezzacapo. 2022. “Representation Learning via Quantum Neural Tangent Kernels.” PRX Quantum 3 (3): 030323. https://doi.org/10.1103/PRXQuantum.3.030323. 
+.| | - Schuld, Maria. 2021. “Supervised Quantum Machine Learning Models Are Kernel Methods.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2101.11020. 
+.| | - Shirai, Norihito, Kenji Kubo, Kosuke Mitarai, and Keisuke Fujii. 2021. “Quantum Tangent Kernel.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2111.02951. 
+.| | - Liu,Y.,Arunachalam,S.&Temme,K.A rigorous and robust quantum speed-up insupervised machine learning. Nat. Phys. 17, 1013–1017 (2021). https://doi.org/10.1038/s41567- 021-01287-z 
+
+
+#### Cluster-B: Applications of Quantum computing in biology
+> To start out in this area we reccomend going through the literature review paper [The prospects of quantum computing in molecular computational biology](https://arxiv.org/abs/2005.12792) Outerial et al. which reviews the discussed problems at a high level. Note that being practical problems, there is more creativity required to design and approach problems and some general prerequisties include design of hamiltonians and basic understanding of lattice models in biophysics. 
+
+ Research Area |  Type (research[R]/tutorials[T]/code[C]), relevant research areas, prerequisites    | Relevant research    
+--- | --- | --- 
+ Protein Folding  | Quanutm Approximate Optimisation Algorithm [R] | [A quantum alternating operator ansatz with hard and soft constraints for lattice protein folding](https://arxiv.org/pdf/1810.13411.pdf) Fingerhuth et al. 
+. | Variational Quantum Eigensolver [R]| [Resource-Efficient Quantum Algorithm for Protein Folding](https://arxiv.org/pdf/1908.02163.pdf) Robert et al. 
+.| Variational Quantum Eigensolver, Matlab [T][C]| [Resource-Efficient Quantum Algorithm for Protein Folding Matlab community tutorial](https://www.mathworks.com/help/matlab/math/ground-state-protein-folding-using-variational-quantum-eigensolver-vqe.html#mw_d653153e-02d5-4350-8476-448e19c5b005) 
+. | Quantum Annealing [R]| [Coarse-grained lattice protein folding on a quantum annealer](https://arxiv.org/pdf/1811.00713.pdf) Babej et al. 
+
+>According to Outerial et al. in the literature review, quantum computing to solve sequence alignment  is still a recently emerging problem area
+
+ *** | ***    | ***    
+--- | --- | --- 
+ Sequence Alignment | Quantum Pattern recognition, dynamic programming [R]| [Α Quantum Pattern Recognition Method for Improving Pairwise Sequence Alignment](https://www.nature.com/articles/s41598-019-43697-3) Prousalis et al. 
+. | QAOA [R]|[ Multi-sequence alignment using the Quantum Approximate Optimization Algorithm](https://arxiv.org/pdf/2308.12103v1.pdf) Madsen et al. 
+
+ *** | ***    | ***    
+--- | --- | --- 
+ Protein-DNA binding data|  | 
+.| |  
 
 
 #### Cluster-C Quantum Computing and Natural Sciences
