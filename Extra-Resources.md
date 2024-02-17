@@ -30,14 +30,14 @@ A full chapter in quantum measurement, delivers a solid foundation for this topi
 Research Area |  Type (research[R]/tutorials[T]/code[C]), relevant research areas, prerequisites | Relevant Links
 --- | --- | --- 
 Quantum neural networks | Introductory Turorial [T][C] | [Qiskit Community Tutourial on QNN](https://qiskit-community.github.io/qiskit-machine-learning/tutorials/01_neural_networks.html) 
-. | Foundational Paper [R]| [Training Deep Quantum Neural Networks](https://www.nature.com/articles/s41467-020-14454-2) Beer et al. 
+. | Foundational Paper on QNN [R]| [Training Deep Quantum Neural Networks](https://www.nature.com/articles/s41467-020-14454-2) Beer et al. 
 .| Transfer learning, Hybrid algorithms [R]|  [“Transfer Learning in Hybrid Classical-Quantum Neural Networks.”](https://quantum-journal.org/papers/q-2020-10-09-340/) Mari et al.
 
 
 *** |  ***    | ***
 --- | --- | --- 
 Quantum NLP | Introductory Tutorial [T] | [An introduction to Quantum Natural Language Processing](https://medium.com/qiskit/an-introduction-to-quantum-natural-language-processing-7aa4cc73c674) IBM
- . | Foundational paper [R]| [“Quantum Natural Language Processing on Near-Term Quantum Computers.”](http://arxiv.org/abs/2005.04147) K. Meichanetzidis et al 2021[R]
+ . | Foundational paper in QNLP [R]| [“Quantum Natural Language Processing on Near-Term Quantum Computers.”](http://arxiv.org/abs/2005.04147) K. Meichanetzidis et al 2021[R]
 . | Foundational paper [R] |  [“Foundations for Near-Term Quantum Natural Language Processing.”](https://arxiv.org/abs/2012.03755) Coecke et al.
 . | Popular Code Repo [C][T] |  ["Lambeq: A High- Level Python Library for Quantum Natural Language Processing"](https://github.com/CQCL/lambeq) Coeke et al
 . | Sentiment Analysis, hierarchical clustering [R]| [“How to Make Qubits Speak.”](http://arxiv.org/abs/2107.06776) Coecke et al
@@ -46,11 +46,12 @@ Quantum NLP | Introductory Tutorial [T] | [An introduction to Quantum Natural La
 
 *** |  ***    | ***
 --- | --- | --- 
- Quantum Computer Vision | Foundational paper on CNN [R]   | - Cong, I., Choi, S. & Lukin, M.D. Quantum convolutional neural networks. Nat. Phys. 15, 1273–1278 (2019). https://arxiv.org/pdf/1810.03787.pdf
+ Quantum Computer Vision | Introductory Tutorial [C][T] | [Qiskit Community Tutorial ](https://qiskit-community.github.io/qiskit-machine-learning/tutorials/11_quantum_convolutional_neural_networks.html)
+.| Foundational paper on CNN [R]   | [Quantum convolutional neural networks.](https://arxiv.org/pdf/1810.03787.pdf)  Cong et al. 
+. | Foundational paper | [Quanvolutional neural networks: powering image recognition with quantum circuits.](https://arxiv.org/abs/1904.04767) Henderson et al. 
+. | | 
 .| | - Pesah, Arthur, M. Cerezo, Samson Wang, Tyler Volkoff, Andrew T. Sornborger, and Patrick J. Coles. n.d. “Absence of Barren Plateaus in Quantum Convolutional Neural Networks.” Physical Review X 11 (4): 041011. https://doi.org/10.1103/PhysRevX.11.041011 
 .| |- Herrmann, J., Llima, S.M., Remm, A. et al. Realizing quantum convolutional neural networks on a superconducting quantum processor to recognize quantum phases. Nat Commun 13, 4144 (2022). https://doi.org/10.1038/s41467-022-31679-5 
-
-- Henderson, M., Shakya, S., Pradhan, S. et al. Quanvolutional neural networks: powering image recognition with quantum circuits. Quantum Mach. Intell. 2, 2 (2020). https://doi. org/10.1007/s42484-020-00012-y 
 
 *** |  ***    | ***
 --- | --- | --- 
@@ -70,12 +71,13 @@ Quantum NLP | Introductory Tutorial [T] | [An introduction to Quantum Natural La
 .| Variational Quantum Eigensolver, Matlab [T][C]| [Resource-Efficient Quantum Algorithm for Protein Folding Matlab community tutorial](https://www.mathworks.com/help/matlab/math/ground-state-protein-folding-using-variational-quantum-eigensolver-vqe.html#mw_d653153e-02d5-4350-8476-448e19c5b005) 
 . | Quantum Annealing [R]| [Coarse-grained lattice protein folding on a quantum annealer](https://arxiv.org/pdf/1811.00713.pdf) Babej et al. 
 
->According to Outerial et al. in the literature review, quantum computing to solve sequence alignment  is still a recently emerging problem area
+>According to Outerial et al. in the literature review, quantum computing to solve sequence alignment is still a recently emerging problem area and HMMs which are typically used regarding this problem still don't have a lot of equivalents in research that provide a quantum advantage though it is fast evolving still. 
 
  *** | ***    | ***    
 --- | --- | --- 
  Sequence Alignment | Quantum Pattern recognition, dynamic programming [R]| [Α Quantum Pattern Recognition Method for Improving Pairwise Sequence Alignment](https://www.nature.com/articles/s41598-019-43697-3) Prousalis et al. 
 . | QAOA [R]|[ Multi-sequence alignment using the Quantum Approximate Optimization Algorithm](https://arxiv.org/pdf/2308.12103v1.pdf) Madsen et al. 
+.| FRQI (Flexible Representation of Quantum Images) [R] | [A biological sequence comparison algorithm using quantum computers](https://arxiv.org/pdf/2303.13608.pdf) Kösoglu-Kind et al. 
 
  *** | ***    | ***    
 --- | --- | --- 
