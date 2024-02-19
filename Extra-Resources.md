@@ -212,9 +212,9 @@ optimize and enhance existing computational algorithms for image classification,
 - [IBM Quantum Computer](https://quantum-computing.ibm.com/?fbclid=IwAR0qb-Ag2v4OGCOTl_NlsPmsTYOPhP5z9tdQGM2wVcY3h8toa05FBD6ofMY) gives you remote access to quantum computing technology.
 
 ## Technical diary
-[How to install python](https://www.youtube.com/watch?v=M323OL6K5vs)
-[How to install PennyLane | PennyLane Tutorial](https://youtube.com/watch?v=RDdYapLntbE)
-When "jupyter command can not be found", click [here](https://stackoverflow.com/questions/35313876/after-installing-with-pip-jupyter-command-not-found) because the issue may be you have python3 and not python installed.
+- [How to install python](https://www.youtube.com/watch?v=M323OL6K5vs)
+- [How to install PennyLane | PennyLane Tutorial](https://youtube.com/watch?v=RDdYapLntbE)
+- When "jupyter command can not be found", click [here](https://stackoverflow.com/questions/35313876/after-installing-with-pip-jupyter-command-not-found) because the issue may be you have python3 and not python installed.
 
 ## List of questions/future topics for exploration
 - How do you entangle qubits?
