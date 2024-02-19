@@ -107,19 +107,39 @@ Leonard. Three Lectures on Complexity and Black Holes. Springer International Pu
 ### Science of Quantum Computing
 
 #### Cluster-D Quantum Error Correction/Detection 
-- Fowler, Austin G., Matteo Mariantoni, John M. Martinis, and Andrew N. Cleland. 2012. “Sur- face Codes: Towards Practical Large-Scale Quantum Computation.” Physical Review. A 86 (3): 032324. https://doi.org/10.1103/PhysRevA.86.032324 
-- How Space and Time Could Be a Quantum Error-Correcting Code.QuantaMagazine.https: //www.quantamagazine.org/how-space-and-time-could-be-a-quantum-error- correcting-code-20190103/ 
-- Kibe, Tanay, Prabha Mandayam, and Ayan Mukhopadhyay. 2022. “Holographic Spacetime, Black Holes and Quantum Error Correcting Codes: A Review.” The European Physical Journal C 82 (5): 463. https://doi.org/10.1140/epjc/s10052-022-10382-1 
-- Pastawski, Fernando, Beni Yoshida, Daniel Harlow, and John Preskill. 2015. “Holographic Quantum Error-Correcting Codes: Toy Models for the Bulk/boundary Correspondence.” Jour- nal of High Energy Physics 2015 (6). https://doi.org/10.1007/JHEP06(2015)149. 
-- Urbanek, Miroslav, Benjamin Nachman, and Wibe A. de Jong. 2020. “Error Detection on Quantum Computers Improving the Accuracy of Chemical Calculations.” Physical Review. A 102 (2): 022427. https://doi.org/10.1103/PhysRevA.102.022427 
-- Oscar Higgott. 2022. PyMatching: A Python Package for Decoding Quantum Codes with Minimum-Weight Perfect Matching. ACM Transactions on Quantum Computing 3, 3, Article 16 (September 2022), 16 pages. https://doi.org/10.1145/3505637 
-- FlamingPy, a cross-platform Python library with a variety of backends for efficient simu- lations of error correction in fault-tolerant quantum computers. https://github.com/XanaduAI/flamingpy 
+> **Prerequisites:** Basic understanding of quantum computing principles; Familiarity with error correction concepts in quantum computing.
+
+- **"Surface Codes: Towards Practical Large-Scale Quantum Computation" by Fowler et al. (2012)** - Provides insights into surface codes, a class of quantum error-correcting codes suitable for large-scale quantum computation.
+ / Fowler, Austin G., Matteo Mariantoni, John M. Martinis, and Andrew N. Cleland. 2012. “Sur- face Codes: Towards Practical Large-Scale Quantum Computation.” Physical Review. A 86 (3): 032324. https://doi.org/10.1103/PhysRevA.86.032324
+
+- **"How Space and Time Could Be a Quantum Error-Correcting Code" from Quanta Magazine** - Explores the concept of using space and time as quantum error-correcting codes, offering a novel perspective on error correction techniques.
+/ How Space and Time Could Be a Quantum Error-Correcting Code.QuantaMagazine.https: //www.quantamagazine.org/how-space-and-time-could-be-a-quantum-error- correcting-code-20190103/
+
+- **"Holographic Spacetime, Black Holes and Quantum Error Correcting Codes: A Review" by Kibe et al. (2022)** - Reviews the relationship between holographic spacetime, black holes, and quantum error correcting codes, offering insights into advanced error correction mechanisms. 
+/ Kibe, Tanay, Prabha Mandayam, and Ayan Mukhopadhyay. 2022. “Holographic Spacetime, Black Holes and Quantum Error Correcting Codes: A Review.” The European Physical Journal C 82 (5): 463. https://doi.org/10.1140/epjc/s10052-022-10382-1 
+
+- **"Holographic Quantum Error-Correcting Codes: Toy Models for the Bulk/boundary Correspondence" by Pastawski et al. (2015)** - Presents toy models for holographic quantum error-correcting codes, aiding in understanding the bulk/boundary correspondence in quantum error correction. 
+/ Pastawski, Fernando, Beni Yoshida, Daniel Harlow, and John Preskill. 2015. “Holographic Quantum Error-Correcting Codes: Toy Models for the Bulk/boundary Correspondence.” Jour- nal of High Energy Physics 2015 (6). https://doi.org/10.1007/JHEP06(2015)149. 
+
+- **"Error Detection on Quantum Computers Improving the Accuracy of Chemical Calculations" by Urbanek et al. (2020)** - Discusses error detection techniques on quantum computers and their applications in improving the accuracy of chemical calculations.
+ / Urbanek, Miroslav, Benjamin Nachman, and Wibe A. de Jong. 2020. “Error Detection on Quantum Computers Improving the Accuracy of Chemical Calculations.” Physical Review. A 102 (2): 022427. https://doi.org/10.1103/PhysRevA.102.022427 
+
+**Additional Resources:**
+
+- **"PyMatching: A Python Package for Decoding Quantum Codes with Minimum-Weight Perfect Matching" by Oscar Higgott (2022)** - Introduces PyMatching, a Python package for decoding quantum codes, which can be useful for implementing error correction algorithms. / Oscar Higgott. 2022. PyMatching: A Python Package for Decoding Quantum Codes with Minimum-Weight Perfect Matching. ACM Transactions on Quantum Computing 3, 3, Article 16 (September 2022), 16 pages. https://doi.org/10.1145/3505637 
+
+- **FlamingPy** - A cross-platform Python library with various backends for efficient simulations of error correction in fault-tolerant quantum computers. https://github.com/XanaduAI/flamingpy 
 
 #### Cluster-E Quantum Computational Complexity
-- Bernstein, Ethan, and Umesh Vazirani. 1997. “Quantum Complexity Theory.” SIAM Journal on Computing 26 (5): 1411–73. https://doi.org/10.1137/S0097539796300921 
-- Watrous, John. 2008. “Quantum Computational Complexity.” arXiv [quant-Ph]. arXiv. http: //arxiv.org/abs/0804.3401. 
-- Chapman, Shira, and Giuseppe Policastro. 2022. “Quantum Computational Complexity from Quantum Information to Black Holes and Back.” The European Physical Journal C 82 (2): 128. https://doi.org/10.1140/epjc/s10052-022-10037-1 
-- Susskind, 
+> **Prerequisites:** Basic understanding of quantum mechanics; Familiarity with computational complexity theory
+
+**Relevant Research:**
+- Bernstein, Ethan, and Umesh Vazirani. 1997. **“Quantum Complexity Theory.”** SIAM Journal on Computing 26 (5): 1411–73. - This seminal paper lays the foundation for understanding quantum complexity theory, exploring concepts such as quantum Turing machines and complexity classes.  https://doi.org/10.1137/S0097539796300921 
+
+- Watrous, John. 2008.**“Quantum Computational Complexity.”** arXiv [quant-Ph]. - This paper provides an overview of quantum computational complexity, discussing topics like quantum algorithms and complexity classes. arXiv. http: //arxiv.org/abs/0804.3401. 
+
+- Chapman, Shira, and Giuseppe Policastro. 2022. **“Quantum Computational Complexity from Quantum Information to Black Holes and Back.”** The European Physical Journal C 82 (2): 128. - This recent contribution connects quantum computational complexity with broader topics such as quantum information theory and black holes. https://doi.org/10.1140/epjc/s10052-022-10037-1 
+
 
 ### Improvements in quantum computing theory techniques
 
