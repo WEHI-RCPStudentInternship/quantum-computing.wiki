@@ -1,9 +1,51 @@
+## Definition List
+
+**Qubit**
+Subatomic particles that move rapidly between states.
+Example: electrons that change between spin states.
+ 
+**Superposition**
+Analogy: When a coin is being flipped, it is in a state of superposition between its two faces; heads and tails. Similarly, qubits in their natural states exist a superposition of both their up and down (0 or 1) states. However, when the coin is stopped, or the qubit is measured, it can only exist in a definitive pure state.
+
+**Entanglement**
+When 2 or more qubits are in a closed state of superposition. Their final outcomes when measured, are mathematically related
+ 
+**Interference**
+What qubit amplitudes do when you add them up (constructive and destructive interference).
+ 
+**Wave function collapse**
+A wave function in superposition of a few states is reduced to a single state. Occurs in qubits from measurement.
+ 
+**Error Mitigation**
+Add different amounts of noise and extrapolate to what the answer would be if there was no noise
+ 
+**Ket 0 |0> and Ket 1 |1>**
+Notation encoding the state of a system. During superposition, a complex linear combination of these states is used.
+ 
+**Ket +**
+Qubit is in equal superposition of ket 0 and ket 1, thus has a 50% probability of being each state when measured.
+ 
+**Bell States**
+Specific quantum states of two qubits that represent the simplest (and maximal) examples of quantum entanglement
+ 
+**Algorithm**
+a step-by-step procedure to perform a calculation, or a sequence of instructions to solve a problem, where each step can be performed on a computer.
+ 
+**Quantum algorithm**
+An algorithm that involves entanglement and/or superposition.
+A sequence of quantum gates performed on one or more qubits that harness interference to change quantum states that boosts the probability of creating deterministic behaviour from entangled qubits.
+
+## Extra Readings
+
+> The following extra readings provides mathematical explanations of all the important concepts appearing in the roadmap, assuming that the reader has  knowledges in:
+- Calculus 2 
+- Linear Algebra
+- Physics 2
  
 ### For Stage-Zero
 
 - [The Bloch sphere and Hopf fibrations.pdf](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12505765/The.Bloch.sphere.and.Hopf.fibrations.pdf). 6-pages long reading, that illustrates the mathematical properties of the Bloch Sphere and Hopf with simple examples. 
 - [Entanglement and the Power of One Qubit](https://github.com/WEHI-ResearchComputing/quantum-computing/files/12568031/0505213.pdf). An important paper in the field of quantum, researchers looked into a special quantum circuit and its capability to perform a complex task efficiently, even when starting with a barely active quantum bit (qubit).
-
 
 
 ### For Stage-One
@@ -150,45 +192,6 @@ Generalisation and Overparameterization
 ##### Symmetry in quantum machine learning 
 - Larocca, Martin, Frederic Sauvage, Faris M. Sbahi, Guillaume Verdon, Patrick J. Coles, and M. Cerezo. 2022. “Group-Invariant Quantum Machine Learning.” arXiv [quant-Ph]. arXiv. http://arxiv.org/abs/2205.02261. 
 
-
-
-## Definition List
-
-**Qubit**
-Subatomic particles that move rapidly between states.
-Example: electrons that change between spin states.
- 
-**Superposition**
-Analogy: When a coin is being flipped, it is in a state of superposition between its two faces; heads and tails. Similarly, qubits in their natural states exist a superposition of both their up and down (0 or 1) states. However, when the coin is stopped, or the qubit is measured, it can only exist in a definitive pure state.
-
-**Entanglement**
-When 2 or more qubits are in a closed state of superposition. Their final outcomes when measured, are mathematically related
- 
-**Interference**
-What qubit amplitudes do when you add them up (constructive and destructive interference).
- 
-**Wave function collapse**
-A wave function in superposition of a few states is reduced to a single state. Occurs in qubits from measurement.
- 
-**Error Mitigation**
-Add different amounts of noise and extrapolate to what the answer would be if there was no noise
- 
-**Ket 0 |0> and Ket 1 |1>**
-Notation encoding the state of a system. During superposition, a complex linear combination of these states is used.
- 
-**Ket +**
-Qubit is in equal superposition of ket 0 and ket 1, thus has a 50% probability of being each state when measured.
- 
-**Bell States**
-Specific quantum states of two qubits that represent the simplest (and maximal) examples of quantum entanglement
- 
-**Algorithm**
-a step-by-step procedure to perform a calculation, or a sequence of instructions to solve a problem, where each step can be performed on a computer.
- 
-**Quantum algorithm**
-An algorithm that involves entanglement and/or superposition.
-A sequence of quantum gates performed on one or more qubits that harness interference to change quantum states that boosts the probability of creating deterministic behaviour from entangled qubits.
-
 ## Further Application Ideas
 - AI (more power for forward and back propagation) - people with machine learning experience would be helpful
 - Neural models - down to molecular scale
@@ -219,12 +222,7 @@ When "jupyter command can not be found", click [here](https://stackoverflow.com/
 - Is there downside in creating a highly entangled (lots of qubit) system?
 - Why does measuring qubit state collapse the system?
 
-## Extra Readings
 
-> The following extra readings provides mathematical explanations of all the important concepts appearing in the roadmap, assuming that the reader has  knowledges in:
-- Calculus 2 
-- Linear Algebra
-- Physics 2
 
 
 
