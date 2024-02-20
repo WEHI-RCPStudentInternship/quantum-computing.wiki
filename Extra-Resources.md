@@ -215,6 +215,7 @@ optimize and enhance existing computational algorithms for image classification,
 - [How to install python](https://www.youtube.com/watch?v=M323OL6K5vs)
 - [How to install PennyLane | PennyLane Tutorial](https://youtube.com/watch?v=RDdYapLntbE)
 - When "jupyter command can not be found", click [here](https://stackoverflow.com/questions/35313876/after-installing-with-pip-jupyter-command-not-found) because the issue may be you have python3 and not python installed.
+- [Qiskit - Machine Learning Tutorials](https://qiskit-community.github.io/qiskit-machine-learning/tutorials/index.html)
 
 ## List of questions/future topics for exploration
 - How do you entangle qubits?
