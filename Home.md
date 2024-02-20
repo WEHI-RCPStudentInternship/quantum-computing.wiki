@@ -11,7 +11,7 @@ We've invested considerable time reviewing various videos and articles on this t
 
 Our goal is, for people with any background to benefit from this wiki page by following the presented road map, from state zero to three, providing vital foundations to beginners to enable them to develop further. 
 
-We also aim to put a few practical applications within the field of biology in the form of code based on recent relevant research which has been detailed on [this page of implementations and results.](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Interns'-Code-Implementations) 
+We also aim to put a few practical applications within the field of biology in the form of code based on recent relevant research which has been detailed on [this page of implementations and results.](https://github.com/WEHI-ResearchComputing/quantum-computing/wiki/Code-Implementations) 
 
 ## About the presentation
 The goal of the presentation is a summary of this wiki page, including how decisions are made during the construction of this wiki page. 
