@@ -1,6 +1,9 @@
 # Welcome to the quantum-computing wiki!
 
 This project aims to integrate valuable resources in quantum computing for researchers from WEHI, enabling them to quickly grasp the key concepts and ideas in the field of quantum computing and save valuable time. 
+
+You can view [the Onboarding checklist here for more details](https://github.com/WEHI-RCPStudentInternship/quantum-computing/wiki/Onboarding-checklist-for-WEHI-Interns)
+
 ***
 
 
